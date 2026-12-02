@@ -2,287 +2,287 @@
 <!-- Generat per eines/generar-idiomes.mjs: no l'editis a mà.
      Cada pàgina traduïda hi és tres vegades (català a l'arrel, es/ i en/), enllaçades amb hreflang. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://labelluco.net/</loc>
+  <url><loc>https://labelluco.net/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/"/>
   </url>
-  <url><loc>https://labelluco.net/es/</loc>
+  <url><loc>https://labelluco.net/es/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/"/>
   </url>
-  <url><loc>https://labelluco.net/en/</loc>
+  <url><loc>https://labelluco.net/en/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/"/>
   </url>
-  <url><loc>https://labelluco.net/apps.html</loc>
+  <url><loc>https://labelluco.net/apps.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/apps.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/apps.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/apps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/apps.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/apps.html</loc>
+  <url><loc>https://labelluco.net/es/apps.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/apps.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/apps.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/apps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/apps.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/apps.html</loc>
+  <url><loc>https://labelluco.net/en/apps.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/apps.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/apps.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/apps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/apps.html"/>
   </url>
-  <url><loc>https://labelluco.net/serveis.html</loc>
+  <url><loc>https://labelluco.net/serveis.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/serveis.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/serveis.html</loc>
+  <url><loc>https://labelluco.net/es/serveis.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/serveis.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/serveis.html</loc>
+  <url><loc>https://labelluco.net/en/serveis.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/serveis.html"/>
   </url>
-  <url><loc>https://labelluco.net/qui-soc.html</loc>
+  <url><loc>https://labelluco.net/qui-soc.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/qui-soc.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/qui-soc.html</loc>
+  <url><loc>https://labelluco.net/es/qui-soc.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/qui-soc.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/qui-soc.html</loc>
+  <url><loc>https://labelluco.net/en/qui-soc.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/qui-soc.html"/>
   </url>
-  <url><loc>https://labelluco.net/contacte.html</loc>
+  <url><loc>https://labelluco.net/contacte.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/contacte.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/contacte.html</loc>
+  <url><loc>https://labelluco.net/es/contacte.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/contacte.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/contacte.html</loc>
+  <url><loc>https://labelluco.net/en/contacte.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/contacte.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/contacte.html"/>
   </url>
-  <url><loc>https://labelluco.net/terra-bloc.html</loc>
+  <url><loc>https://labelluco.net/terra-bloc.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-bloc.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/terra-bloc.html</loc>
+  <url><loc>https://labelluco.net/es/terra-bloc.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-bloc.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/terra-bloc.html</loc>
+  <url><loc>https://labelluco.net/en/terra-bloc.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-bloc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-bloc.html"/>
   </url>
-  <url><loc>https://labelluco.net/terra-rutes.html</loc>
+  <url><loc>https://labelluco.net/terra-rutes.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-rutes.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/terra-rutes.html</loc>
+  <url><loc>https://labelluco.net/es/terra-rutes.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-rutes.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/terra-rutes.html</loc>
+  <url><loc>https://labelluco.net/en/terra-rutes.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-rutes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-rutes.html"/>
   </url>
-  <url><loc>https://labelluco.net/terra-parceles.html</loc>
+  <url><loc>https://labelluco.net/terra-parceles.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-parceles.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/terra-parceles.html</loc>
+  <url><loc>https://labelluco.net/es/terra-parceles.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-parceles.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/terra-parceles.html</loc>
+  <url><loc>https://labelluco.net/en/terra-parceles.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-parceles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-parceles.html"/>
   </url>
-  <url><loc>https://labelluco.net/terra-analisi.html</loc>
+  <url><loc>https://labelluco.net/terra-analisi.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-analisi.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/terra-analisi.html</loc>
+  <url><loc>https://labelluco.net/es/terra-analisi.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-analisi.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/terra-analisi.html</loc>
+  <url><loc>https://labelluco.net/en/terra-analisi.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-analisi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-analisi.html"/>
   </url>
-  <url><loc>https://labelluco.net/terra-camp.html</loc>
+  <url><loc>https://labelluco.net/terra-camp.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-camp.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/terra-camp.html</loc>
+  <url><loc>https://labelluco.net/es/terra-camp.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-camp.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/terra-camp.html</loc>
+  <url><loc>https://labelluco.net/en/terra-camp.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-camp.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-camp.html"/>
   </url>
-  <url><loc>https://labelluco.net/terra-visibilitat.html</loc>
+  <url><loc>https://labelluco.net/terra-visibilitat.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-visibilitat.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/terra-visibilitat.html</loc>
+  <url><loc>https://labelluco.net/es/terra-visibilitat.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-visibilitat.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/terra-visibilitat.html</loc>
+  <url><loc>https://labelluco.net/en/terra-visibilitat.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/terra-visibilitat.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/terra-visibilitat.html"/>
   </url>
-  <url><loc>https://labelluco.net/treballs.html</loc>
+  <url><loc>https://labelluco.net/treballs.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/treballs.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/treballs.html</loc>
+  <url><loc>https://labelluco.net/es/treballs.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/treballs.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/treballs.html</loc>
+  <url><loc>https://labelluco.net/en/treballs.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/treballs.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/treballs.html"/>
   </url>
-  <url><loc>https://labelluco.net/era.html</loc>
+  <url><loc>https://labelluco.net/era.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/era.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/era.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/era.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/era.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/era.html</loc>
+  <url><loc>https://labelluco.net/es/era.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/era.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/era.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/era.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/era.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/era.html</loc>
+  <url><loc>https://labelluco.net/en/era.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/era.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/era.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/era.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/era.html"/>
   </url>
-  <url><loc>https://labelluco.net/siembra-teruel.html</loc>
+  <url><loc>https://labelluco.net/siembra-teruel.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/siembra-teruel.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/siembra-teruel.html</loc>
+  <url><loc>https://labelluco.net/es/siembra-teruel.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/siembra-teruel.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/siembra-teruel.html</loc>
+  <url><loc>https://labelluco.net/en/siembra-teruel.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/siembra-teruel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/siembra-teruel.html"/>
   </url>
-  <url><loc>https://labelluco.net/el-otro-lado.html</loc>
+  <url><loc>https://labelluco.net/el-otro-lado.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/el-otro-lado.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/el-otro-lado.html</loc>
+  <url><loc>https://labelluco.net/es/el-otro-lado.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/el-otro-lado.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/el-otro-lado.html</loc>
+  <url><loc>https://labelluco.net/en/el-otro-lado.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/el-otro-lado.html"/>
   </url>
-  <url><loc>https://labelluco.net/privacitat/terraanalisi.html</loc></url>
-  <url><loc>https://labelluco.net/privacitat/terrabloc.html</loc></url>
-  <url><loc>https://labelluco.net/privacitat/terracamp.html</loc></url>
-  <url><loc>https://labelluco.net/privacitat/terraparceles.html</loc></url>
-  <url><loc>https://labelluco.net/privacitat/terrarutes.html</loc></url>
-  <url><loc>https://labelluco.net/privacitat/terravisibilitat.html</loc></url>
-  <url><loc>https://labelluco.net/privacitat/web.html</loc></url>
-  <url><loc>https://labelluco.net/condicions/terraanalisi.html</loc></url>
-  <url><loc>https://labelluco.net/condicions/terrabloc.html</loc></url>
-  <url><loc>https://labelluco.net/condicions/terracamp.html</loc></url>
-  <url><loc>https://labelluco.net/condicions/terraparceles.html</loc></url>
-  <url><loc>https://labelluco.net/condicions/terrarutes.html</loc></url>
-  <url><loc>https://labelluco.net/condicions/terravisibilitat.html</loc></url>
+  <url><loc>https://labelluco.net/privacitat/terraanalisi.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terrabloc.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terracamp.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terraparceles.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terrarutes.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terravisibilitat.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/web.html</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://labelluco.net/condicions/terraanalisi.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://labelluco.net/condicions/terrabloc.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://labelluco.net/condicions/terracamp.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://labelluco.net/condicions/terraparceles.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://labelluco.net/condicions/terrarutes.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://labelluco.net/condicions/terravisibilitat.html</loc><lastmod>2026-11-27</lastmod></url>
 </urlset>

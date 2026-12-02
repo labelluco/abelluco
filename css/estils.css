@@ -1177,3 +1177,35 @@ p {
   text-align: right;
   color: var(--color-text-mut);
 }
+
+/* Franja que suggereix la versió de l'idioma del navegador (js/app.js) */
+.avis-idioma {
+  background-color: var(--color-primari-suau);
+  border-bottom: 1px solid var(--color-vora);
+  font-size: 0.95rem;
+}
+
+.avis-idioma__fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espai-xs) var(--espai-s);
+  padding-top: var(--espai-xs);
+  padding-bottom: var(--espai-xs);
+}
+
+.avis-idioma__enllac {
+  font-weight: 700;
+  color: var(--color-primari);
+}
+
+.avis-idioma__tancar {
+  margin-left: auto;
+  padding: 0 var(--espai-xs);
+  border: 0;
+  background: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--color-text-mut);
+  cursor: pointer;
+}

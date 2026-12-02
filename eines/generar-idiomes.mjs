@@ -18,11 +18,13 @@
 //    (img/captures/<app>/ca/...): a es/ i en/ apunten a la seva;
 //  - a totes les pàgines (també les catalanes) escriu el bloc «idiomes» de la
 //    capçalera: canònica, hreflang, og:url i og:locale;
-//  - torna a escriure sitemap.xml.
+//  - escriu el selector d'idioma de la capçalera (enllaços normals a l'HTML);
+//  - torna a escriure sitemap.xml, amb la data de l'últim canvi (lastmod) de cada pàgina.
 //
 // Les pàgines de es/ i en/ no s'editen mai a mà: s'edita la catalana i el
 // diccionari, i es torna a executar aquest script abans del commit.
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 import { ES } from '../js/i18n/es.js';
 import { EN } from '../js/i18n/en.js';
 import { ES as ES_NUCLI } from '../nucli/js/i18n/es.js';
@@ -164,7 +166,32 @@ function posarBlocIdiomes(pagina, html, idioma) {
   return html.slice(0, posicio) + '\n' + blocIdiomes(pagina, idioma) + html.slice(posicio);
 }
 
+// --- Selector d'idioma de la capçalera ---
+// Enllaços normals a l'HTML (no creats per JavaScript), perquè els cercadors
+// els vegin i segueixin. Adreces des de l'arrel, perquè també funcionin en local.
+function posarSelector(pagina, html, idioma) {
+  const enllacos = Object.keys(IDIOMES).map((altre) => {
+    const actiu = altre === idioma;
+    const ruta = adreca(pagina, altre).slice(DOMINI.length);
+    return `<a class="selector-idioma__opcio${actiu ? ' selector-idioma__opcio--actiu' : ''}" href="${ruta}" hreflang="${altre}" lang="${altre}"${actiu ? ' aria-current="true"' : ''}>${altre.toUpperCase()}</a>`;
+  }).join('');
+  return html.replace(/(<div id="selector-idioma"[^>]*>)[\s\S]*?(<\/div>)/, (tot, obertura, tancament) => obertura + enllacos + tancament);
+}
+
 // --- Sitemap ---
+// Data de l'últim canvi (lastmod): la del darrer commit que va tocar el fitxer;
+// si té canvis sense desar a git, avui.
+function darrerCanvi(fitxer) {
+  const avui = new Date().toISOString().slice(0, 10);
+  try {
+    execFileSync('git', ['diff', '--quiet', 'HEAD', '--', fitxer]);
+    const data = execFileSync('git', ['log', '-1', '--format=%cs', '--', fitxer], { encoding: 'utf8' }).trim();
+    return data || avui;
+  } catch {
+    return avui;
+  }
+}
+
 async function escriureSitemap() {
   const entrades = [];
   for (const pagina of PAGINES) {
@@ -173,12 +200,13 @@ async function escriureSitemap() {
       `    <xhtml:link rel="alternate" hreflang="x-default" href="${adreca(pagina, 'ca')}"/>`,
     ].join('\n');
     for (const idioma of Object.keys(IDIOMES)) {
-      entrades.push(`  <url><loc>${adreca(pagina, idioma)}</loc>\n${alternatives}\n  </url>`);
+      const data = darrerCanvi(IDIOMES[idioma].carpeta + pagina);
+      entrades.push(`  <url><loc>${adreca(pagina, idioma)}</loc><lastmod>${data}</lastmod>\n${alternatives}\n  </url>`);
     }
   }
   for (const carpeta of CARPETES_SENSE_TRADUIR) {
     for (const fitxer of (await readdir(carpeta)).filter((nom) => nom.endsWith('.html')).sort()) {
-      entrades.push(`  <url><loc>${DOMINI}/${carpeta}/${fitxer}</loc></url>`);
+      entrades.push(`  <url><loc>${DOMINI}/${carpeta}/${fitxer}</loc><lastmod>${darrerCanvi(`${carpeta}/${fitxer}`)}</lastmod></url>`);
     }
   }
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -195,10 +223,10 @@ ${entrades.join('\n')}
 for (const pagina of PAGINES) {
   // Sempre amb salts de línia LF (git els converteix si cal).
   const original = (await readFile(pagina, 'utf8')).replace(/\r\n?/g, '\n');
-  const catala = posarBlocIdiomes(pagina, original, 'ca');
+  const catala = posarSelector(pagina, posarBlocIdiomes(pagina, original, 'ca'), 'ca');
   await writeFile(pagina, catala);
   for (const idioma of ['es', 'en']) {
-    const html = posarBlocIdiomes(pagina, traduir(pagina, catala, idioma), idioma)
+    const html = posarSelector(pagina, posarBlocIdiomes(pagina, traduir(pagina, catala, idioma), idioma), idioma)
       .replace('<!DOCTYPE html>', `<!DOCTYPE html>\n<!-- Generat per eines/generar-idiomes.mjs a partir de ../${pagina}: no l'editis a mà. -->`);
     await mkdir(IDIOMES[idioma].carpeta, { recursive: true });
     await writeFile(IDIOMES[idioma].carpeta + pagina, html);
