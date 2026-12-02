@@ -25,8 +25,9 @@ privadesa i les condicions d'ús de les apps Terra. Pàgines estàtiques, sense 
   `og:url`/`og:locale` (bloc «idiomes» de la capçalera) i `sitemap.xml`; s'atura si falta una traducció.
   Pàgina traduïda nova: afegeix-la a `PAGINES` de l'script
 - `css/estils.css` (les pàgines l'enllacen amb `?v=AAAA-MM-DD`: quan el canviïs, posa-hi la data nova a totes les pàgines catalanes
-  i torna a generar els idiomes, perquè els navegadors no facin servir la versió antiga), `js/app.js` (selector d'idioma amb enllaços, redirecció de les adreces antigues `?idioma=` i del
-  primer accés a les pàgines catalanes segons l'idioma desat o del navegador, mai per als robots; carrusel), `img/`
+  i torna a generar els idiomes, perquè els navegadors no facin servir la versió antiga), `js/app.js` (sense redirecció per l'idioma del navegador: a les pàgines
+  catalanes, una franja suggereix la versió de l'idioma del navegador; només redirigeix qui ja ha triat un idioma o arriba amb
+  una adreça antiga `?idioma=`, mai els robots; carrusel). El selector d'idioma l'escriu l'script d'idiomes a l'HTML. `img/`
   Cada pàgina porta etiquetes Open Graph (imatge `img/compartir.jpg`)
 - `nucli/` és una CÒPIA del repositori nucli: no s'edita mai aquí; s'actualitza amb `./actualitzar-nucli.sh`.
 
