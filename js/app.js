@@ -88,7 +88,7 @@ function mostrarAvisIdioma() {
     desarIdioma('ca');
     avis.remove();
   });
-  document.body.prepend(avis);
+  document.body.append(avis);
 }
 
 const desti = idiomaDesti();

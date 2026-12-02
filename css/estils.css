@@ -1179,9 +1179,16 @@ p {
 }
 
 /* Franja que suggereix la versió de l'idioma del navegador (js/app.js) */
+/* Flotant a baix: no desplaça el contingut quan apareix (sense salt de disseny). */
 .avis-idioma {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
   background-color: var(--color-primari-suau);
-  border-bottom: 1px solid var(--color-vora);
+  border-top: 1px solid var(--color-vora);
+  box-shadow: var(--ombra-flotant);
   font-size: 0.95rem;
 }
 
