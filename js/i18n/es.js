@@ -497,8 +497,6 @@ export const ES = {
     "La ruta sobre el relieve en 3D, con la imagen aérea",
   "Per quines parcel·les del Cadastre passa i quins trams van per forests públiques i vies pecuàries (orientatiu)":
     "Por qué parcelas del Catastro pasa y qué tramos van por montes públicos y vías pecuarias (orientativo)",
-  "Rutes d'ajuntaments i entitats":
-    "Rutas de ayuntamientos y entidades",
   "Obre amb un enllaç o un codi QR les rutes que ofereixen ajuntaments, oficines de turisme i allotjaments":
     "Abre con un enlace o un código QR las rutas que ofrecen ayuntamientos, oficinas de turismo y alojamientos",
   "Les teves rutes i la teva ubicació es desen només al dispositiu":
@@ -1003,4 +1001,28 @@ export const ES = {
     "Radio de hasta 30 km con Terra Visibilitat Pro",
   "Obre Terra Visibilitat":
     "Abre Terra Visibilitat",
+
+  // Zones de Terra Rutes (pàgina de Terra Rutes i Serveis)
+  "Rutes d'ajuntaments, establiments i entitats":
+    "Rutas de ayuntamientos, establecimientos y entidades",
+  "Mira'n un exemple: les rutes d'Olba, amb on menjar i dormir":
+    "Mira un ejemplo: las rutas de Olba, con dónde comer y dormir",
+  "Vols les rutes del teu poble o establiment a Terra Rutes?":
+    "¿Quieres las rutas de tu pueblo o establecimiento en Terra Rutes?",
+  "Les rutes del teu poble o establiment, al mòbil de qui us visita":
+    "Las rutas de tu pueblo o establecimiento, en el móvil de quien os visita",
+  "Per a ajuntaments, oficines de turisme, allotjaments, restaurants i entitats: una pàgina pròpia amb les rutes de la zona, que s'obren a Terra Rutes amb un enllaç o amb el codi QR d'un cartell.":
+    "Para ayuntamientos, oficinas de turismo, alojamientos, restaurantes y entidades: una página propia con las rutas de la zona, que se abren en Terra Rutes con un enlace o con el código QR de un cartel.",
+  "Les rutes del municipi i les que vulguis afegir, amb el mapa, el perfil i el desnivell":
+    "Las rutas del municipio y las que quieras añadir, con el mapa, el perfil y el desnivel",
+  "On menjar i dormir: fitxes dels establiments de la zona":
+    "Dónde comer y dormir: fichas de los establecimientos de la zona",
+  "Un cartell amb el codi QR per penjar al poble o a l'establiment":
+    "Un cartel con el código QR para colgar en el pueblo o en el establecimiento",
+  "Qui segueix la ruta la té al mòbil, també on no hi ha cobertura":
+    "Quien sigue la ruta la tiene en el móvil, también donde no hay cobertura",
+  "Mira l'exemple d'Olba":
+    "Mira el ejemplo de Olba",
+  "Demana la teva zona":
+    "Pide tu zona",
 };
