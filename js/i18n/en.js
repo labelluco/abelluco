@@ -812,20 +812,24 @@ export const EN = {
     "Siembra Teruel · CITA",
   "Com se segueix una campanya de llavors?":
     "How do you keep track of a seed campaign?",
-  "Un panell web privat perquè el CITA segueixi les varietats de tomata del seu Banc de Llavors, els padrins que les cultiven i les fitxes de laboratori.":
-    "A private web dashboard for CITA to follow the tomato varieties in its Seed Bank, the growers who sponsor them and the lab records.",
+  "Una web amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat perquè el CITA segueixi els padrins que les cultiven i les fitxes de laboratori.":
+    "A website with the map and pages of 52 local tomato varieties, and a private dashboard for CITA to follow the growers who sponsor them and the lab records.",
   "Desenvolupament web, dades, mapes":
     "Web development, data, maps",
   "Siembra Teruel: panell web de les tomates del Banc de Llavors del CITA · L'Abelluco":
     "Siembra Teruel: web dashboard for the tomatoes in CITA's Seed Bank · L'Abelluco",
-  "Panell web privat per al CITA, dins del projecte Siembra Teruel: varietats tradicionals de tomata, padrins, apadrinaments i fitxes de laboratori, amb mapes i estadístiques.":
-    "A private web dashboard for CITA, as part of the Siembra Teruel project: traditional tomato varieties, sponsors, sponsorships and lab records, with maps and statistics.",
+  "Web per al CITA, dins del projecte Siembra Teruel: una part pública amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat amb padrins, apadrinaments i fitxes de laboratori.":
+    "A website for CITA, as part of the Siembra Teruel project: a public section with the map and pages of 52 local tomato varieties, and a private dashboard with sponsors, sponsorships and lab records.",
   "Siembra Teruel: les tomates del Banc de Llavors del CITA":
     "Siembra Teruel: the tomatoes in CITA's Seed Bank",
   "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) en què persones de tota la província de Terol, els padrins, cultiven varietats tradicionals de tomata del seu Banc de Llavors.":
     "Siembra Teruel is a project by CITA (the Agrifood Research and Technology Centre of Aragon) in which people from all over the province of Teruel, the sponsors, grow traditional tomato varieties from its Seed Bank.",
   "Per a la campanya del 2026 he fet un panell web privat on l'equip del CITA consulta en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments, amb les fotos, els comentaris i les fitxes de laboratori.":
     "For the 2026 campaign I built a private web dashboard where the CITA team can see the 56 varieties, 180 sponsors and 214 sponsorships in one place, with their photos, comments and lab records.",
+  "La web té també una part pública, oberta a tothom: el mapa de les varietats segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i mesures de laboratori.":
+    "The website also has a public section, open to everyone: a map of the varieties by municipality of origin and a page for each of 52 local tomato varieties, with photos and lab measurements (in Spanish).",
+  "Veure les varietats":
+    "See the varieties",
   "Web del CITA":
     "CITA website",
   "Les varietats de la campanya, amb el mapa dels municipis d'origen":
