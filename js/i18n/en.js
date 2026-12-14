@@ -60,8 +60,8 @@ export const EN = {
   "El relleu i les imatges vénen de l'IGN i del Cadastre a Espanya, i de fonts mundials obertes a la resta del món.":
     'Terrain and imagery come from IGN and the Cadastre in Spain, and from open global sources everywhere else.',
   'Sense instal·lar res': 'Nothing to install',
-  "S'obren al navegador i es poden afegir a la pantalla d'inici. Aviat, també a Google Play.":
-    'They open in your browser and can be added to your home screen. Coming soon to Google Play.',
+  "S'obren al navegador i es poden afegir a la pantalla d'inici. La majoria també són a Google Play.":
+    "They open in your browser and can be added to your home screen. Most are also on Google Play.",
 
 
   // Pàgines noves: inici, serveis i qui soc
@@ -441,6 +441,10 @@ export const EN = {
     "In a few seconds you get the model in 3D, with aerial imagery on top, and you can rotate it, zoom in and exaggerate the relief.",
   "Totes les apps":
     "All the apps",
+  "També funciona al navegador del mòbil o de l'ordinador, sense instal·lar res.":
+    "It also works in your phone or computer browser, with nothing to install.",
+  "Instal·la-la des de Google Play":
+    "Get it on Google Play",
   "Funciona al navegador del mòbil o de l'ordinador, sense instal·lar res. Aviat, també a Google Play.":
     "Works in your phone or computer browser, with nothing to install. Coming soon to Google Play.",
   "Què pots fer":
