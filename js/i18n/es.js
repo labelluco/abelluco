@@ -443,8 +443,8 @@ export const ES = {
     "Todas las apps",
   "També funciona al navegador del mòbil o de l'ordinador, sense instal·lar res.":
     "También funciona en el navegador del móvil o del ordenador, sin instalar nada.",
-  "Instal·la-la des de Google Play":
-    "Instálala desde Google Play",
+  "Baixa a Google Play":
+    "Disponible en Google Play",
   "Funciona al navegador del mòbil o de l'ordinador, sense instal·lar res. Aviat, també a Google Play.":
     "Funciona en el navegador del móvil o del ordenador, sin instalar nada. Pronto, también en Google Play.",
   "Què pots fer":

@@ -1216,3 +1216,28 @@ p {
   color: var(--color-text-mut);
   cursor: pointer;
 }
+
+/* --- Insígnia oficial de Google Play (img/google-play/<idioma>/insignia.png) --- */
+.insignia-play {
+  display: inline-flex;
+  align-items: center;
+}
+
+.insignia-play img {
+  width: auto;
+  height: 3.1rem;
+}
+
+/* A les targetes d'apps.html, per damunt de l'enllaç que cobreix la targeta. */
+.insignia-play--targeta {
+  position: relative;
+  z-index: 1;
+  align-self: flex-start;
+  margin-top: var(--espai-s);
+}
+
+.targeta-app .insignia-play img {
+  height: 2.6rem;
+  margin-bottom: 0;
+  border-radius: 0;
+}
