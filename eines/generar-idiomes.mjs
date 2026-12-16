@@ -15,7 +15,8 @@
 //    també les de srcset)
 //    i deixa igual els enllaços a les altres pàgines traduïdes;
 //  - les captures de pantalla de les apps tenen una carpeta per idioma
-//    (img/captures/<app>/ca/...): a es/ i en/ apunten a la seva;
+//    (img/captures/<app>/ca/...), i la insígnia de Google Play també
+//    (img/google-play/ca/...): a es/ i en/ apunten a la seva;
 //  - a totes les pàgines (també les catalanes) escriu el bloc «idiomes» de la
 //    capçalera: canònica, hreflang, og:url i og:locale;
 //  - escriu el selector d'idioma de la capçalera (enllaços normals a l'HTML);
@@ -113,7 +114,7 @@ function traduir(pagina, html, idioma) {
     }
 
     const captura = atribut(etiqueta, 'src');
-    if (captura !== null && /^img\/captures\/[^/]+\/ca\//.test(captura)) {
+    if (captura !== null && /^img\/(captures\/[^/]+|google-play)\/ca\//.test(captura)) {
       etiqueta = canviarAtribut(etiqueta, 'src', captura.replace('/ca/', `/${idioma}/`));
     }
 
