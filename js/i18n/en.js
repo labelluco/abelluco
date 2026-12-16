@@ -19,7 +19,7 @@ export const EN = {
   "Una família d'apps, una per a cada pregunta": 'A family of apps, one for each question',
   'Cada app respon una pregunta concreta sobre el terreny, a partir de dades obertes.':
     'Each app answers a specific question about the land, using open data.',
-  "Obre l'app": 'Open the app',
+  "Obre-la al navegador": 'Open in your browser',
 
   'Com és aquest terreny en 3D?': 'What does this terrain look like in 3D?',
   "Models 3D del relleu per veure'ls a la pantalla o imprimir-los.": '3D terrain models to view on screen or print.',
