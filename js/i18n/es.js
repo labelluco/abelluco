@@ -1033,4 +1033,16 @@ export const ES = {
     "Mira el ejemplo de Olba",
   "Demana la teva zona":
     "Pide tu zona",
+  "Intel·ligència artificial, amb criteri":
+    "Inteligencia artificial, con criterio",
+  "Fer servir la IA on aporta, i fer-ho bé:":
+    "Usar la IA donde aporta, y hacerlo bien:",
+  "automatitzar tasques repetitives: correus, documents, fulls de dades i informes":
+    "automatizar tareas repetitivas: correos, documentos, hojas de datos e informes",
+  "integrar-la al teu projecte o entitat, on té sentit i on no":
+    "integrarla en tu proyecto o entidad, donde tiene sentido y donde no",
+  "models locals i petits, especialitzats en una tasca, que funcionen al teu ordinador amb pocs recursos i sense que les dades en surtin":
+    "modelos locales y pequeños, especializados en una tarea, que funcionan en tu ordenador con pocos recursos y sin que los datos salgan de él",
+  "fer-la servir bé: cuidar les dades, revisar sempre el que diu, no dependre d'una sola empresa i provar models oberts":
+    "usarla bien: cuidar los datos, revisar siempre lo que dice, no depender de una sola empresa y probar modelos abiertos",
 };
