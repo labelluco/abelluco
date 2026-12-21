@@ -35,10 +35,6 @@ export const ES = {
     'La cuenca visual de un punto sobre el relieve, con la altura del observador y del objetivo.',
   'Antenes, internet rural, incendis, impacte visual': 'Antenas, internet rural, incendios, impacto visual',
 
-  'Quantes hores de sol hi toquen?': '¿Cuántas horas de sol le dan?',
-  "Hores de sol directe d'un punt o d'una parcel·la, amb l'ombra de les muntanyes, qualsevol dia de l'any.":
-    'Horas de sol directo de un punto o de una parcela, con la sombra de las montañas, cualquier día del año.',
-  'Cultius, hivernacles, plaques solars, cases': 'Cultivos, invernaderos, placas solares, casas',
 
   'Com és aquesta ruta?': '¿Cómo es esta ruta?',
   "Grava les teves sortides i segueix tracks sobre el mapa. Obre GPX o KML, mira'n el perfil i el relleu 3D, uneix-los i edita'ls.":
@@ -79,16 +75,10 @@ export const ES = {
     "Tecnología y medio natural al servicio del territorio",
   "Què puc fer per tu":
     "Qué puedo hacer por ti",
-  "Descobreix les apps":
-    "Descubre las apps",
   "Què faig":
     "Qué hago",
-  "Apps pròpies":
-    "Apps propias",
   "Les apps":
     "Las apps",
-  "Desenvolupament a mida":
-    "Desarrollo a medida",
   "Han confiat en L'Abelluco":
     "Han confiado en L'Abelluco",
   "Parlem del teu projecte":
@@ -213,8 +203,6 @@ export const ES = {
   // Portada nova: carrusel de les apps i clients
   "Tecnologia i ruralitat.":
     "Tecnología y ruralidad.",
-  "A L'Abelluco treballem amb eines digitals, educació ambiental i gestió del medi natural per entendre i cuidar el territori. Ho fem des del món rural i amb els valors de l'economia social i solidària.":
-    "En L'Abelluco trabajamos con herramientas digitales, educación ambiental y gestión del medio natural para entender y cuidar el territorio. Lo hacemos desde el mundo rural y con los valores de la economía social y solidaria.",
   "Més informació":
     "Más información",
   "App anterior":
@@ -345,30 +333,12 @@ export const ES = {
     "Propietarios, agricultores, gestores de fincas",
   "En desenvolupament":
     "En desarrollo",
-  "Aquestes apps encara les estic acabant. Arribaran a Google Play quan estiguin a punt.":
-    "Estas apps aún las estoy terminando. Llegarán a Google Play cuando estén listas.",
   "Coincideix la meva parcel·la amb el Cadastre?":
     "¿Coincide mi parcela con el Catastro?",
   "Mesura una parcel·la sobre el terreny amb el GPS del mòbil i compara-la amb la del Cadastre.":
     "Mide una parcela sobre el terreno con el GPS del móvil y compárala con la del Catastro.",
   "Propietaris, pagesos, tècnics de camp":
     "Propietarios, agricultores, técnicos de campo",
-  "Arriba l'aigua a tot arreu?":
-    "¿Llega el agua a todas partes?",
-  "Dissenya el reg per goteig d'una parcel·la i comprova si el cabal arriba a tots els trams.":
-    "Diseña el riego por goteo de una parcela y comprueba si el caudal llega a todos los tramos.",
-  "Pagesos, horts, instal·ladors de reg":
-    "Agricultores, huertos, instaladores de riego",
-  "Aplicacions multiplataforma i projectes d'electrònica amb plataformes com Arduino, micro:bit o Compluino.":
-    "Aplicaciones multiplataforma y proyectos de electrónica con plataformas como Arduino, micro:bit o Compluino.",
-  "Gestió del medi natural":
-    "Gestión del medio natural",
-  "Gestió forestal i del medi natural: inventaris, cartografia i SIG, i suport a la custòdia del territori.":
-    "Gestión forestal y del medio natural: inventarios, cartografía y SIG, y apoyo a la custodia del territorio.",
-  "Educació ambiental":
-    "Educación ambiental",
-  "Disseny de programes, activitats i materials, i assessorament a equipaments d'educació ambiental.":
-    "Diseño de programas, actividades y materiales, y asesoramiento a equipamientos de educación ambiental.",
   "Projectes d'electrònica":
     "Proyectos de electrónica",
   "Sensors, estacions de mesura, automatismes i robòtica educativa amb Arduino, micro:bit o Compluino, del prototip a la instal·lació.":
@@ -389,14 +359,10 @@ export const ES = {
   // Programari lliure en termes generals
   "Programari lliure, sempre que es pot":
     "Software libre, siempre que se puede",
-  "Som partidaris del programari lliure: fem servir eines lliures, hi contribuïm i, sempre que el projecte ho permet, publiquem el codi amb llicència lliure.":
-    "Somos partidarios del software libre: usamos herramientas libres, contribuimos a ellas y, siempre que el proyecto lo permite, publicamos el código con licencia libre.",
   "Quan el projecte ho permet, el codi es publica amb llicència lliure i qualsevol pot revisar què fa i com ho fa.":
     "Cuando el proyecto lo permite, el código se publica con licencia libre y cualquiera puede revisar qué hace y cómo lo hace.",
 
   // Apps pròpies: Android i web
-  "Aplicacions per entendre i cuidar el territori, a Google Play (Android) i al navegador (web).":
-    "Aplicaciones para entender y cuidar el territorio, en Google Play (Android) y en el navegador (web).",
 
   // Pàgines de cada app (terra-*.html), a partir de les fitxes de Google Play
   "Terra Bloc: models 3D del terreny per imprimir · L'Abelluco":
@@ -657,8 +623,6 @@ export const ES = {
   // Títols i encapçalaments per als cercadors
   "Apps per conèixer el terreny":
     "Apps para conocer el terreno",
-  "Apps, desenvolupament a mida i gestió forestal des d'Olba (Terol)":
-    "Apps, desarrollo a medida y gestión forestal desde Olba (Teruel)",
 
   // Preus del Pro a les pàgines de les apps (IVA inclòs)
   "Preu del Pro: 4,99 € (IVA inclòs), pagament únic.":
@@ -1045,4 +1009,42 @@ export const ES = {
     "modelos locales y pequeños, especializados en una tarea, que funcionan en tu ordenador con pocos recursos y sin que los datos salgan de él",
   "fer-la servir bé: cuidar les dades, revisar sempre el que diu, no dependre d'una sola empresa i provar models oberts":
     "usarla bien: cuidar los datos, revisar siempre lo que dice, no depender de una sola empresa y probar modelos abiertos",
+
+  // Portada amb l'oferta i un treball, enllaços de Serveis als treballs i Custòdia
+  "Mapes, dades i formació per al món rural · Olba (Terol)":
+    "Mapas, datos y formación para el mundo rural · Olba (Teruel)",
+  "Ajudo entitats, cooperatives i centres de recerca a recollir, ordenar i compartir les dades del territori, amb mapes i aplicacions a mida. També formo professorat.":
+    "Ayudo a entidades, cooperativas y centros de investigación a recoger, ordenar y compartir los datos del territorio, con mapas y aplicaciones a medida. También formo a profesorado.",
+  "Veure treballs":
+    "Ver trabajos",
+  "Un panell per seguir 214 apadrinaments i un mapa públic amb 52 varietats locals de tomata.":
+    "Un panel para seguir 214 apadrinamientos y un mapa público con 52 variedades locales de tomate.",
+  "Dades per a projectes agroambientals":
+    "Datos para proyectos agroambientales",
+  "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":
+    "Recogida de datos, paneles privados, mapas y catálogos públicos para centros de investigación, bancos de semillas, cooperativas y entidades.",
+  "Un exemple: Siembra Teruel":
+    "Un ejemplo: Siembra Teruel",
+  "Educació i formació":
+    "Educación y formación",
+  "Formació per al professorat i materials d'educació ambiental: hort escolar, mapes i micro:bit.":
+    "Formación para el profesorado y materiales de educación ambiental: huerto escolar, mapas y micro:bit.",
+  "Rutes i territori":
+    "Rutas y territorio",
+  "Les rutes d'un municipi o d'un establiment en una pàgina pròpia, amb mapa, perfil i un cartell amb codi QR.":
+    "Las rutas de un municipio o de un establecimiento en una página propia, con mapa, perfil y un cartel con código QR.",
+  "Una demostració: la zona d'Olba":
+    "Una demostración: la zona de Olba",
+  "També faig electrònica a mida, assessorament en noves tecnologies i gestió forestal i del medi natural.":
+    "También hago electrónica a medida, asesoramiento en nuevas tecnologías y gestión forestal y del medio natural.",
+  "Tots els serveis":
+    "Todos los servicios",
+  "Un exemple: les apps Terra":
+    "Un ejemplo: las apps Terra",
+  "Un exemple: El otro lado":
+    "Un ejemplo: El otro lado",
+  "Custòdia està oberta a col·laboracions: si formes part d'una entitat de custòdia i t'interessa, parlem-ne.":
+    "Custòdia está abierta a colaboraciones: si formas parte de una entidad de custodia y te interesa, hablemos.",
+  "Soc partidari del programari lliure: faig servir eines lliures, hi contribueixo i, sempre que el projecte ho permet, publico el codi amb llicència lliure.":
+    "Soy partidario del software libre: uso herramientas libres, contribuyo a ellas y, siempre que el proyecto lo permite, publico el código con licencia libre.",
 };

@@ -138,7 +138,7 @@ p {
   order: 3;
   display: flex;
   justify-content: space-between;
-  gap: var(--espai-s);
+  gap: var(--espai-xs);
   width: 100%;
   padding-bottom: var(--espai-xs);
 }
@@ -150,6 +150,13 @@ p {
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
+}
+
+/* Mòbils molt estrets: perquè hi càpiguen els cinc enllaços en tots els idiomes. */
+@media (max-width: 359px) {
+  .navegacio a {
+    font-size: 0.875rem;
+  }
 }
 
 .navegacio a:hover {
@@ -687,20 +694,37 @@ p {
     url("../img/portada-millars.jpg") center 30% / cover no-repeat;
 }
 
-.portada--foto .portada__fila {
-  grid-template-columns: 1fr;
+/* Treball destacat: captura i una frase, tot enllaçat a la seva pàgina. */
+.portada__treball {
+  display: block;
+  max-width: 30rem;
+  overflow: hidden;
+  border: 1px solid var(--color-vora);
+  border-radius: var(--radi-gran);
+  background-color: var(--color-superficie);
+  box-shadow: var(--ombra);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.portada__treball img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.portada__treball-text {
+  display: grid;
+  gap: var(--espai-xxs);
+  padding: var(--espai-s) var(--espai-m);
+}
+
+.portada__treball:hover strong {
+  text-decoration: underline;
 }
 
 .portada--foto .portada__text {
   max-width: 36rem;
-}
-
-/* En pantalla gran el títol va en una sola línia en tots els idiomes
-   (en castellà i anglès és més llarg que l'amplada del text). */
-@media (min-width: 1000px) {
-  .portada--foto h1 {
-    white-space: nowrap;
-  }
 }
 
 /* Al mòbil el text ocupa tota l'amplada: la vela clara el cobreix sencer. */
@@ -712,36 +736,20 @@ p {
   }
 }
 
-/* Cinc fitxes: dues per fila en tauleta (la cinquena, sola i ampla) i, en
-   pantalla gran, tres a dalt i dues a baix, centrades en una graella de sis. */
+/* Dues fitxes: una al costat de l'altra, ocupant tota l'amplada. */
 @media (min-width: 640px) {
-  .graella-blocs--cinc {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .graella-blocs--cinc > :last-child {
-    grid-column: 1 / -1;
-  }
-
-  /* Dues fitxes: una al costat de l'altra, ocupant tota l'amplada. */
   .graella-blocs--dos {
     grid-template-columns: 1fr 1fr;
   }
 }
 
-@media (min-width: 1000px) {
-  .graella-blocs--cinc {
-    grid-template-columns: repeat(6, 1fr);
-  }
+.blocs__nota {
+  margin: var(--espai-m) 0 0;
+}
 
-  .graella-blocs--cinc > * {
-    grid-column: span 2;
-  }
-
-  .graella-blocs--cinc > :nth-child(4),
-  .graella-blocs--cinc > :nth-child(5) {
-    grid-column: span 3;
-  }
+.blocs__nota a {
+  font-weight: 700;
+  color: var(--color-primari);
 }
 
 /* --- Carrusel de les apps (portada) --- */
