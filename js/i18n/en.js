@@ -774,28 +774,28 @@ export const EN = {
   // Treballs: Siembra Teruel (CITA)
   "Siembra Teruel · CITA":
     "Siembra Teruel · CITA",
-  "Com se segueix una campanya de llavors?":
-    "How do you keep track of a seed campaign?",
-  "Una web amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat perquè el CITA segueixi els padrins que les cultiven i les fitxes de laboratori.":
-    "A website with the map and pages of 52 local tomato varieties, and a private dashboard for CITA to follow the growers who sponsor them and the lab records.",
+  "Com es gestiona un programa d'apadrinament de llavors?":
+    "How do you manage a seed sponsorship programme?",
+  "Un panell perquè el CITA gestioni el programa d'apadrinament del seu Banc de Llavors, centrat inicialment en les tomates, i una web pública amb les varietats apadrinades.":
+    "A dashboard for CITA to manage its Seed Bank's sponsorship programme, focused initially on tomatoes, and a public website of the sponsored varieties.",
   "Desenvolupament web, dades, mapes":
     "Web development, data, maps",
-  "Siembra Teruel: panell web de les tomates del Banc de Llavors del CITA · L'Abelluco":
-    "Siembra Teruel: web dashboard for the tomatoes in CITA's Seed Bank · L'Abelluco",
-  "Web per al CITA, dins del projecte Siembra Teruel: una part pública amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat amb padrins, apadrinaments i fitxes de laboratori.":
-    "A website for CITA, as part of the Siembra Teruel project: a public section with the map and pages of 52 local tomato varieties, and a private dashboard with sponsors, sponsorships and lab records.",
-  "Siembra Teruel: les tomates del Banc de Llavors del CITA":
-    "Siembra Teruel: the tomatoes in CITA's Seed Bank",
-  "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) en què persones de tota la província de Terol, els padrins, cultiven varietats tradicionals de tomata del seu Banc de Llavors.":
-    "Siembra Teruel is a project by CITA (the Agrifood Research and Technology Centre of Aragon) in which people from all over the province of Teruel, the sponsors, grow traditional tomato varieties from its Seed Bank.",
-  "Per a la campanya del 2026 he fet un panell web privat on l'equip del CITA consulta en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments, amb les fotos, els comentaris i les fitxes de laboratori.":
-    "For the 2026 campaign I built a private web dashboard where the CITA team can see the 56 varieties, 180 sponsors and 214 sponsorships in one place, with their photos, comments and lab records.",
-  "La web té també una part pública, oberta a tothom: el mapa de les varietats segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i mesures de laboratori.":
-    "The website also has a public section, open to everyone: a map of the varieties by municipality of origin and a page for each of 52 local tomato varieties, with photos and lab measurements (in Spanish).",
+  "Siembra Teruel: un panell per a l'apadrinament de varietats locals · L'Abelluco":
+    "Siembra Teruel: a dashboard for sponsoring local varieties · L'Abelluco",
+  "Panell web per gestionar el programa d'apadrinament del Banc de Llavors del CITA, centrat inicialment en les tomates, amb una web pública de les varietats apadrinades: mapa, fotos i mesures de laboratori.":
+    "A web dashboard to manage the sponsorship programme of CITA's Seed Bank, focused initially on tomatoes, with a public website of the sponsored varieties: map, photos and lab measurements.",
+  "Siembra Teruel: un panell per a l'apadrinament de varietats locals":
+    "Siembra Teruel: a dashboard for sponsoring local varieties",
+  "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) per conservar les varietats tradicionals d'hortalisses i llegums de la província de Terol i fomentar-ne el cultiu. Els padrins, persones de tota la província, cultiven als seus horts varietats del Banc de Llavors.":
+    "Siembra Teruel is a project by CITA (the Agri-Food Research and Technology Centre of Aragon) to preserve the traditional vegetable and legume varieties of the province of Teruel and encourage people to grow them. The sponsors, people from across the province, grow varieties from the Seed Bank in their own gardens.",
+  "He creat el panell web amb què l'equip del CITA gestiona el programa d'apadrinament, centrat inicialment en les tomates. Hi consulta i hi edita en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments de la campanya del 2026, amb les fotos, els comentaris i les fitxes de laboratori.":
+    "I built the web dashboard the CITA team uses to manage the sponsorship programme, focused initially on tomatoes. In one place, they can view and edit the 56 varieties, 180 sponsors and 214 sponsorships of the 2026 season, with photos, comments and lab records.",
+  "Inclou també una web pública, oberta a tothom, que mostra les varietats apadrinades: el mapa segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i mesures de laboratori.":
+    "It also includes a public website, open to everyone, showing the sponsored varieties: a map by municipality of origin and pages for 52 local tomato varieties, with photos and lab measurements.",
   "Veure les varietats":
     "See the varieties",
-  "Web del CITA":
-    "CITA website",
+  "El projecte al web del CITA":
+    "The project on CITA's website",
   "Les varietats de la campanya, amb el mapa dels municipis d'origen":
     "The campaign's varieties, with a map of where they come from",
   "Apadrinaments per comarca":
@@ -1021,8 +1021,8 @@ export const EN = {
     "Featured project",
   "Veure el projecte":
     "See the project",
-  "Persones de tota la província de Terol cultiven varietats tradicionals de tomata del Banc de Llavors. He fet el panell on l'equip del CITA segueix els 214 apadrinaments de la campanya i un mapa públic amb 52 varietats locals.":
-    "People across the province of Teruel grow traditional tomato varieties from the Seed Bank. I built the dashboard where the CITA team follows the season's 214 seed sponsorships, and a public map of 52 local varieties.",
+  "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les mesures de laboratori.":
+    "CITA's Seed Bank preserves traditional vegetable and legume varieties from Teruel, and people across the province sponsor and grow them. I built the dashboard CITA uses to manage this programme, focused initially on tomatoes, and a public website showing the sponsored varieties and the lab measurements.",
   "Dades per a projectes agroambientals":
     "Data for agri-environmental projects",
   "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":
