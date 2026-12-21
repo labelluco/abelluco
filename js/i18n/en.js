@@ -782,16 +782,16 @@ export const EN = {
     "Web development, data, maps",
   "Siembra Teruel: un panell per a l'apadrinament de varietats locals · L'Abelluco":
     "Siembra Teruel: a dashboard for sponsoring local varieties · L'Abelluco",
-  "Panell web per gestionar el programa d'apadrinament del Banc de Llavors del CITA, centrat inicialment en les tomates, amb una web pública de les varietats apadrinades: mapa, fotos i mesures de laboratori.":
-    "A web dashboard to manage the sponsorship programme of CITA's Seed Bank, focused initially on tomatoes, with a public website of the sponsored varieties: map, photos and lab measurements.",
+  "Panell web per gestionar el programa d'apadrinament del Banc de Llavors del CITA, centrat inicialment en les tomates, amb una web pública de les varietats apadrinades: mapa, fotos i dades de laboratori.":
+    "A web dashboard to manage the sponsorship programme of CITA's Seed Bank, focused initially on tomatoes, with a public website of the sponsored varieties: map, photos and lab data.",
   "Siembra Teruel: un panell per a l'apadrinament de varietats locals":
     "Siembra Teruel: a dashboard for sponsoring local varieties",
   "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) per conservar les varietats tradicionals d'hortalisses i llegums de la província de Terol i fomentar-ne el cultiu. Els padrins, persones de tota la província, cultiven als seus horts varietats del Banc de Llavors.":
     "Siembra Teruel is a project by CITA (the Agri-Food Research and Technology Centre of Aragon) to preserve the traditional vegetable and legume varieties of the province of Teruel and encourage people to grow them. The sponsors, people from across the province, grow varieties from the Seed Bank in their own gardens.",
   "He creat el panell web amb què l'equip del CITA gestiona el programa d'apadrinament, centrat inicialment en les tomates. Hi consulta i hi edita en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments de la campanya del 2026, amb les fotos, els comentaris i les fitxes de laboratori.":
     "I built the web dashboard the CITA team uses to manage the sponsorship programme, focused initially on tomatoes. In one place, they can view and edit the 56 varieties, 180 sponsors and 214 sponsorships of the 2026 season, with photos, comments and lab records.",
-  "Inclou també una web pública, oberta a tothom, que mostra les varietats apadrinades: el mapa segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i mesures de laboratori.":
-    "It also includes a public website, open to everyone, showing the sponsored varieties: a map by municipality of origin and pages for 52 local tomato varieties, with photos and lab measurements.",
+  "Inclou també una web pública, oberta a tothom, que mostra les varietats apadrinades: el mapa segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i dades de laboratori.":
+    "It also includes a public website, open to everyone, showing the sponsored varieties: a map by municipality of origin and pages for 52 local tomato varieties, with photos and lab data.",
   "Veure les varietats":
     "See the varieties",
   "El projecte al web del CITA":
@@ -810,8 +810,8 @@ export const EN = {
     "The varieties",
   "Llista amb cercador i mapa dels municipis d'origen":
     "A searchable list and a map of where each one comes from",
-  "Fitxa de cada varietat, amb el resum de les mesures de laboratori":
-    "A page for each variety, with a summary of the lab measurements",
+  "Fitxa de cada varietat, amb el resum de les dades de laboratori":
+    "A page for each variety, with a summary of the lab data",
   "Comparació d'una mateixa varietat entre els llocs on es cultiva":
     "The same variety compared across the places where it is grown",
   "Padrins i apadrinaments":
@@ -1021,8 +1021,8 @@ export const EN = {
     "Featured project",
   "Veure el projecte":
     "See the project",
-  "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les mesures de laboratori.":
-    "CITA's Seed Bank preserves traditional vegetable and legume varieties from Teruel, and people across the province sponsor and grow them. I built the dashboard CITA uses to manage this programme, focused initially on tomatoes, and a public website showing the sponsored varieties and the lab measurements.",
+  "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les dades de laboratori.":
+    "CITA's Seed Bank preserves traditional vegetable and legume varieties from Teruel, and people across the province sponsor and grow them. I built the dashboard CITA uses to manage this programme, focused initially on tomatoes, and a public website showing the sponsored varieties and the lab data.",
   "Dades per a projectes agroambientals":
     "Data for agri-environmental projects",
   "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":
