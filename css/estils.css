@@ -163,7 +163,7 @@ p {
   color: var(--color-primari);
 }
 
-.navegacio a[aria-current="page"] {
+.navegacio a[aria-current] {
   color: var(--color-primari-fosc);
   border-bottom-color: var(--color-primari);
 }
