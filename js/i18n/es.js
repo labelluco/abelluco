@@ -1055,8 +1055,8 @@ export const ES = {
     "Cómo empezamos",
   "1. M'ho expliques":
     "1. Me lo cuentas",
-  "Envia'm un correu o un WhatsApp i digues-me què vols resoldre. No cal que ho tinguis tot definit.":
-    "Envíame un correo o un WhatsApp y dime qué quieres resolver. No hace falta que lo tengas todo definido.",
+  "Envia'm un correu o un WhatsApp i digues-me què vols resoldre. No cal que ho tinguis tot definit: la primera conversa és gratuïta i sense compromís.":
+    "Envíame un correo o un WhatsApp y dime qué quieres resolver. No hace falta que lo tengas todo definido: la primera conversación es gratuita y sin compromiso.",
   "2. Et faig una proposta":
     "2. Te hago una propuesta",
   "Què faré i què no, amb terminis i un preu tancat abans de començar.":
@@ -1093,8 +1093,8 @@ export const ES = {
     "(IVA no incluido).",
   "Què inclou":
     "Qué incluye",
-  "M'ho expliques, et faig una proposta amb un preu tancat i ho fem per parts.":
-    "Me lo cuentas, te hago una propuesta con un precio cerrado y lo hacemos por partes.",
+  "M'ho expliques, et faig una proposta amb un preu tancat i ho fem per parts. La primera conversa és gratuïta i sense compromís.":
+    "Me lo cuentas, te hago una propuesta con un precio cerrado y lo hacemos por partes. La primera conversación es gratuita y sin compromiso.",
   "Els passos i els preus orientatius":
     "Los pasos y los precios orientativos",
   "Tots els serveis i preus orientatius":

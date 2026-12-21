@@ -1055,8 +1055,8 @@ export const EN = {
     "How we get started",
   "1. M'ho expliques":
     "1. You tell me about it",
-  "Envia'm un correu o un WhatsApp i digues-me què vols resoldre. No cal que ho tinguis tot definit.":
-    "Send me an email or a WhatsApp message and tell me what you want to solve. You don't need to have it all worked out.",
+  "Envia'm un correu o un WhatsApp i digues-me què vols resoldre. No cal que ho tinguis tot definit: la primera conversa és gratuïta i sense compromís.":
+    "Send me an email or a WhatsApp message and tell me what you want to solve. You don't need to have it all worked out: the first conversation is free, with no obligation.",
   "2. Et faig una proposta":
     "2. I send you a proposal",
   "Què faré i què no, amb terminis i un preu tancat abans de començar.":
@@ -1093,8 +1093,8 @@ export const EN = {
     "(VAT not included).",
   "Què inclou":
     "What's included",
-  "M'ho expliques, et faig una proposta amb un preu tancat i ho fem per parts.":
-    "You tell me about it, I send you a proposal with a fixed price, and we build it step by step.",
+  "M'ho expliques, et faig una proposta amb un preu tancat i ho fem per parts. La primera conversa és gratuïta i sense compromís.":
+    "You tell me about it, I send you a proposal with a fixed price, and we build it step by step. The first conversation is free, with no obligation.",
   "Els passos i els preus orientatius":
     "The steps and guide prices",
   "Tots els serveis i preus orientatius":
