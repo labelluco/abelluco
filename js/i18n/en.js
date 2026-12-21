@@ -1075,10 +1075,10 @@ export const EN = {
     "Your data organised, a private dashboard for your team, a public map or catalogue, and training to use it. Optional maintenance (fixes and small changes) from €600 a year.",
   "Zona de Terra Rutes":
     "Terra Rutes area",
-  "600 € + 120 € l'any":
-    "€600 + €120 a year",
-  "La pàgina amb les rutes públiques de la zona i fins a 10 de teves, fitxes de fins a 9 establiments amb la informació i les fotos que m'enviïs, i el cartell amb el codi QR a punt per imprimir. La quota anual inclou l'allotjament i fins a 2 hores de canvis.":
-    "The page with the area's public routes and up to 10 of your own, listings for up to 9 businesses using the information and photos you send me, and a print-ready poster with the QR code. The annual fee covers hosting and up to 2 hours of changes.",
+  "600 € + 120 € l'any des del segon":
+    "€600 + €120 a year from year two",
+  "La pàgina amb les rutes públiques de la zona i fins a 10 de teves, fitxes de fins a 9 establiments amb la informació i les fotos que m'enviïs, i el cartell amb el codi QR a punt per imprimir. La quota anual, a partir del segon any, inclou l'allotjament i fins a 2 hores de canvis.":
+    "The page with the area's public routes and up to 10 of your own, listings for up to 9 businesses using the information and photos you send me, and a print-ready poster with the QR code. The annual fee, from the second year, covers hosting and up to 2 hours of changes.",
   "Què és una zona":
     "What an area is",
   "Formació per al professorat":
