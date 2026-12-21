@@ -985,10 +985,10 @@ export const ES = {
     "Las rutas de tu pueblo o establecimiento, en el móvil de quien os visita",
   "Per a ajuntaments, oficines de turisme, allotjaments, restaurants i entitats: una pàgina pròpia amb les rutes de la zona, que s'obren a Terra Rutes amb un enllaç o amb el codi QR d'un cartell.":
     "Para ayuntamientos, oficinas de turismo, alojamientos, restaurantes y entidades: una página propia con las rutas de la zona, que se abren en Terra Rutes con un enlace o con el código QR de un cartel.",
-  "Les rutes del municipi i les que vulguis afegir, amb el mapa, el perfil i el desnivell":
-    "Las rutas del municipio y las que quieras añadir, con el mapa, el perfil y el desnivel",
-  "On menjar i dormir: fitxes dels establiments de la zona":
-    "Dónde comer y dormir: fichas de los establecimientos de la zona",
+  "Les rutes públiques del municipi i fins a 10 de teves, amb el mapa, el perfil i el desnivell":
+    "Las rutas públicas del municipio y hasta 10 tuyas, con el mapa, el perfil y el desnivel",
+  "On menjar i dormir: fitxes de fins a 9 establiments de la zona":
+    "Dónde comer y dormir: fichas de hasta 9 establecimientos de la zona",
   "Un cartell amb el codi QR per penjar al poble o a l'establiment":
     "Un cartel con el código QR para colgar en el pueblo o en el establecimiento",
   "Qui segueix la ruta la té al mòbil, també on no hi ha cobertura":
@@ -1041,8 +1041,6 @@ export const ES = {
     "Una demostración: la zona de Olba",
   "També faig electrònica a mida, assessorament en noves tecnologies i gestió forestal i del medi natural.":
     "También hago electrónica a medida, asesoramiento en nuevas tecnologías y gestión forestal y del medio natural.",
-  "Tots els serveis":
-    "Todos los servicios",
   "Un exemple: les apps Terra":
     "Un ejemplo: las apps Terra",
   "Un exemple: El otro lado":
@@ -1051,4 +1049,54 @@ export const ES = {
     "Custòdia está abierta a colaboraciones: si formas parte de una entidad de custodia y te interesa, hablemos.",
   "Soc partidari del programari lliure: faig servir eines lliures, hi contribueixo i, sempre que el projecte ho permet, publico el codi amb llicència lliure.":
     "Soy partidario del software libre: uso herramientas libres, contribuyo a ellas y, siempre que el proyecto lo permite, publico el código con licencia libre.",
+
+  // Com comencem i preus orientatius
+  "Com comencem":
+    "Cómo empezamos",
+  "1. M'ho expliques":
+    "1. Me lo cuentas",
+  "Envia'm un correu o un WhatsApp i digues-me què vols resoldre. No cal que ho tinguis tot definit.":
+    "Envíame un correo o un WhatsApp y dime qué quieres resolver. No hace falta que lo tengas todo definido.",
+  "2. Et faig una proposta":
+    "2. Te hago una propuesta",
+  "Què faré i què no, amb terminis i un preu tancat abans de començar.":
+    "Qué haré y qué no, con plazos y un precio cerrado antes de empezar.",
+  "3. Ho fem per parts":
+    "3. Lo hacemos por partes",
+  "Ho vas veient i provant mentre avança. En acabar, et quedes les dades del projecte i t'explico com funciona.":
+    "Lo vas viendo y probando mientras avanza. Al terminar, te quedas los datos del proyecto y te explico cómo funciona.",
+  "Encàrrecs típics":
+    "Encargos típicos",
+  "Panell i mapa de dades":
+    "Panel y mapa de datos",
+  "Des de 3.000 €":
+    "Desde 3.000 €",
+  "Dades ordenades, panell privat per al teu equip, mapa o catàleg públic i formació per fer-lo servir. Manteniment opcional (correccions i petits canvis), des de 600 € l'any.":
+    "Datos ordenados, panel privado para tu equipo, mapa o catálogo público y formación para usarlo. Mantenimiento opcional (correcciones y pequeños cambios), desde 600 € al año.",
+  "Zona de Terra Rutes":
+    "Zona de Terra Rutes",
+  "600 € + 120 € l'any":
+    "600 € + 120 € al año",
+  "La pàgina amb les rutes públiques de la zona i fins a 10 de teves, fitxes de fins a 9 establiments amb la informació i les fotos que m'enviïs, i el cartell amb el codi QR a punt per imprimir. La quota anual inclou l'allotjament i fins a 2 hores de canvis.":
+    "La página con las rutas públicas de la zona y hasta 10 tuyas, fichas de hasta 9 establecimientos con la información y las fotos que me envíes, y el cartel con el código QR listo para imprimir. La cuota anual incluye el alojamiento y hasta 2 horas de cambios.",
+  "Què és una zona":
+    "Qué es una zona",
+  "Formació per al professorat":
+    "Formación para el profesorado",
+  "Segons les hores":
+    "Según las horas",
+  "Hort escolar, mapes o micro:bit, al centre o amb el centre de professorat. El preu depèn de les hores i de la tarifa de formació de cada administració.":
+    "Huerto escolar, mapas o micro:bit, en el centro o con el centro de profesorado. El precio depende de las horas y de la tarifa de formación de cada administración.",
+  "Preus orientatius per a entitats, administracions i empreses, IVA no inclòs. Per a la resta de serveis, et faig un pressupost a mida.":
+    "Precios orientativos para entidades, administraciones y empresas, IVA no incluido. Para los demás servicios, te hago un presupuesto a medida.",
+  "(IVA no inclòs).":
+    "(IVA no incluido).",
+  "Què inclou":
+    "Qué incluye",
+  "M'ho expliques, et faig una proposta amb un preu tancat i ho fem per parts.":
+    "Me lo cuentas, te hago una propuesta con un precio cerrado y lo hacemos por partes.",
+  "Els passos i els preus orientatius":
+    "Los pasos y los precios orientativos",
+  "Tots els serveis i preus orientatius":
+    "Todos los servicios y precios orientativos",
 };
