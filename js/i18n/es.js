@@ -1075,10 +1075,10 @@ export const ES = {
     "Datos ordenados, panel privado para tu equipo, mapa o catálogo público y formación para usarlo. Mantenimiento opcional (correcciones y pequeños cambios), desde 600 € al año.",
   "Zona de Terra Rutes":
     "Zona de Terra Rutes",
-  "600 € + 120 € l'any":
-    "600 € + 120 € al año",
-  "La pàgina amb les rutes públiques de la zona i fins a 10 de teves, fitxes de fins a 9 establiments amb la informació i les fotos que m'enviïs, i el cartell amb el codi QR a punt per imprimir. La quota anual inclou l'allotjament i fins a 2 hores de canvis.":
-    "La página con las rutas públicas de la zona y hasta 10 tuyas, fichas de hasta 9 establecimientos con la información y las fotos que me envíes, y el cartel con el código QR listo para imprimir. La cuota anual incluye el alojamiento y hasta 2 horas de cambios.",
+  "600 € + 120 € l'any des del segon":
+    "600 € + 120 € al año desde el segundo",
+  "La pàgina amb les rutes públiques de la zona i fins a 10 de teves, fitxes de fins a 9 establiments amb la informació i les fotos que m'enviïs, i el cartell amb el codi QR a punt per imprimir. La quota anual, a partir del segon any, inclou l'allotjament i fins a 2 hores de canvis.":
+    "La página con las rutas públicas de la zona y hasta 10 tuyas, fichas de hasta 9 establecimientos con la información y las fotos que me envíes, y el cartel con el código QR listo para imprimir. La cuota anual, a partir del segundo año, incluye el alojamiento y hasta 2 horas de cambios.",
   "Què és una zona":
     "Qué es una zona",
   "Formació per al professorat":
