@@ -1017,8 +1017,12 @@ export const ES = {
     "Ayudo a entidades, cooperativas y centros de investigación a recoger, ordenar y compartir los datos del territorio, con mapas y aplicaciones a medida. También formo a profesorado.",
   "Veure treballs":
     "Ver trabajos",
-  "Un panell per seguir 214 apadrinaments i un mapa públic amb 52 varietats locals de tomata.":
-    "Un panel para seguir 214 apadrinamientos y un mapa público con 52 variedades locales de tomate.",
+  "Treball destacat":
+    "Trabajo destacado",
+  "Veure el projecte":
+    "Ver el proyecto",
+  "Persones de tota la província de Terol cultiven varietats tradicionals de tomata del Banc de Llavors. He fet el panell on l'equip del CITA segueix els 214 apadrinaments de la campanya i un mapa públic amb 52 varietats locals.":
+    "Personas de toda la provincia de Teruel cultivan variedades tradicionales de tomate del Banco de Semillas. He hecho el panel donde el equipo del CITA sigue los 214 apadrinamientos de la campaña y un mapa público con 52 variedades locales.",
   "Dades per a projectes agroambientals":
     "Datos para proyectos agroambientales",
   "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":

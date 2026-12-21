@@ -694,37 +694,20 @@ p {
     url("../img/portada-millars.jpg") center 30% / cover no-repeat;
 }
 
-/* Treball destacat: captura i una frase, tot enllaçat a la seva pàgina. */
-.portada__treball {
-  display: block;
-  max-width: 30rem;
-  overflow: hidden;
-  border: 1px solid var(--color-vora);
-  border-radius: var(--radi-gran);
-  background-color: var(--color-superficie);
-  box-shadow: var(--ombra);
-  color: var(--color-text);
-  text-decoration: none;
-}
-
-.portada__treball img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.portada__treball-text {
-  display: grid;
-  gap: var(--espai-xxs);
-  padding: var(--espai-s) var(--espai-m);
-}
-
-.portada__treball:hover strong {
-  text-decoration: underline;
+.portada--foto .portada__fila {
+  grid-template-columns: 1fr;
 }
 
 .portada--foto .portada__text {
   max-width: 36rem;
+}
+
+/* En pantalla gran el títol va en una sola línia en tots els idiomes
+   (en castellà i anglès és més llarg que l'amplada del text). */
+@media (min-width: 1000px) {
+  .portada--foto h1 {
+    white-space: nowrap;
+  }
 }
 
 /* Al mòbil el text ocupa tota l'amplada: la vela clara el cobreix sencer. */
@@ -733,6 +716,29 @@ p {
     background:
       linear-gradient(180deg, rgba(243, 241, 234, 0.9) 0%, rgba(243, 241, 234, 0.8) 70%, rgba(243, 241, 234, 0.48) 100%),
       url("../img/portada-millars.jpg") center 30% / cover no-repeat;
+  }
+}
+
+/* --- Treball destacat (portada): captura i text --- */
+.treball-destacat {
+  display: grid;
+  gap: var(--espai-l);
+  align-items: center;
+}
+
+.treball-destacat__imatge {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-vora);
+  border-radius: var(--radi-gran);
+  box-shadow: var(--ombra);
+}
+
+@media (min-width: 900px) {
+  .treball-destacat {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3.5rem;
   }
 }
 
