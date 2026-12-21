@@ -61,8 +61,8 @@ export const ES = {
 
 
   // Pàgines noves: inici, serveis i qui soc
-  "L'Abelluco · Apps del territori, desenvolupament a mida i gestió forestal":
-    "L'Abelluco · Apps del territorio, desarrollo a medida y gestión forestal",
+  "L'Abelluco · Tecnologia i ruralitat des d'Olba (Terol)":
+    "L'Abelluco · Tecnología y ruralidad desde Olba (Teruel)",
   "Serveis":
     "Servicios",
   "Qui soc":
@@ -347,8 +347,8 @@ export const ES = {
   // Apps privades, nucli lliure
   "Apps per veure, mesurar i entendre el relleu de qualsevol lloc del món: models 3D per imprimir, pendents, visibilitat, hores de sol i rutes.":
     "Apps para ver, medir y entender el relieve de cualquier lugar del mundo: modelos 3D para imprimir, pendientes, visibilidad, horas de sol y rutas.",
-  "Apps per conèixer el terreny, desenvolupament a mida, electrònica, gestió del territori i educació ambiental, amb els valors de l'economia social i solidària.":
-    "Apps para conocer el terreno, desarrollo a medida, electrónica, gestión del territorio y educación ambiental, con los valores de la economía social y solidaria.",
+  "Eines digitals per entendre i cuidar el territori: mapes, apps, dades, formació i assessorament en l'ús ètic i coherent de la IA.":
+    "Herramientas digitales para entender y cuidar el territorio: mapas, apps, datos, formación y asesoramiento en el uso ético y coherente de la IA.",
   "Crec que el territori necessita gent que el conegui i el cuidi, i que cal mirar-lo com un tot: el bosc, l'aigua, els conreus, el paisatge i les persones que hi viuen.":
     "Creo que el territorio necesita gente que lo conozca y lo cuide, y que hay que mirarlo como un todo: el bosque, el agua, los cultivos, el paisaje y las personas que viven en él.",
 
