@@ -155,7 +155,7 @@ p {
 /* Mòbils molt estrets: perquè hi càpiguen els cinc enllaços en tots els idiomes. */
 @media (max-width: 359px) {
   .navegacio a {
-    font-size: 0.875rem;
+    font-size: 0.82rem;
   }
 }
 
