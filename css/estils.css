@@ -740,6 +740,11 @@ p {
     grid-template-columns: 1.2fr 1fr;
     gap: 3.5rem;
   }
+
+  /* En pantalla gran, la captura a l'esquerra; al mòbil, sota el text. */
+  .treball-destacat__imatge {
+    order: -1;
+  }
 }
 
 /* Dues fitxes: una al costat de l'altra, ocupant tota l'amplada. */
@@ -747,6 +752,22 @@ p {
   .graella-blocs--dos {
     grid-template-columns: 1fr 1fr;
   }
+}
+
+/* --- Preus orientatius (serveis) --- */
+.preus__titol {
+  margin-top: 3.5rem;
+}
+
+.bloc .bloc__preu {
+  color: var(--color-accent);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.destacada__enllac {
+  color: #ffffff;
+  font-weight: 700;
 }
 
 .blocs__nota {
