@@ -35,10 +35,6 @@ export const ES = {
     'La cuenca visual de un punto sobre el relieve, con la altura del observador y del objetivo.',
   'Antenes, internet rural, incendis, impacte visual': 'Antenas, internet rural, incendios, impacto visual',
 
-  'Quantes hores de sol hi toquen?': '¿Cuántas horas de sol le dan?',
-  "Hores de sol directe d'un punt o d'una parcel·la, amb l'ombra de les muntanyes, qualsevol dia de l'any.":
-    'Horas de sol directo de un punto o de una parcela, con la sombra de las montañas, cualquier día del año.',
-  'Cultius, hivernacles, plaques solars, cases': 'Cultivos, invernaderos, placas solares, casas',
 
   'Com és aquesta ruta?': '¿Cómo es esta ruta?',
   "Grava les teves sortides i segueix tracks sobre el mapa. Obre GPX o KML, mira'n el perfil i el relleu 3D, uneix-los i edita'ls.":
@@ -79,16 +75,10 @@ export const ES = {
     "Tecnología y medio natural al servicio del territorio",
   "Què puc fer per tu":
     "Qué puedo hacer por ti",
-  "Descobreix les apps":
-    "Descubre las apps",
   "Què faig":
     "Qué hago",
-  "Apps pròpies":
-    "Apps propias",
   "Les apps":
     "Las apps",
-  "Desenvolupament a mida":
-    "Desarrollo a medida",
   "Han confiat en L'Abelluco":
     "Han confiado en L'Abelluco",
   "Parlem del teu projecte":
@@ -213,8 +203,6 @@ export const ES = {
   // Portada nova: carrusel de les apps i clients
   "Tecnologia i ruralitat.":
     "Tecnología y ruralidad.",
-  "A L'Abelluco treballem amb eines digitals, educació ambiental i gestió del medi natural per entendre i cuidar el territori. Ho fem des del món rural i amb els valors de l'economia social i solidària.":
-    "En L'Abelluco trabajamos con herramientas digitales, educación ambiental y gestión del medio natural para entender y cuidar el territorio. Lo hacemos desde el mundo rural y con los valores de la economía social y solidaria.",
   "Més informació":
     "Más información",
   "App anterior":
@@ -345,30 +333,12 @@ export const ES = {
     "Propietarios, agricultores, gestores de fincas",
   "En desenvolupament":
     "En desarrollo",
-  "Aquestes apps encara les estic acabant. Arribaran a Google Play quan estiguin a punt.":
-    "Estas apps aún las estoy terminando. Llegarán a Google Play cuando estén listas.",
   "Coincideix la meva parcel·la amb el Cadastre?":
     "¿Coincide mi parcela con el Catastro?",
   "Mesura una parcel·la sobre el terreny amb el GPS del mòbil i compara-la amb la del Cadastre.":
     "Mide una parcela sobre el terreno con el GPS del móvil y compárala con la del Catastro.",
   "Propietaris, pagesos, tècnics de camp":
     "Propietarios, agricultores, técnicos de campo",
-  "Arriba l'aigua a tot arreu?":
-    "¿Llega el agua a todas partes?",
-  "Dissenya el reg per goteig d'una parcel·la i comprova si el cabal arriba a tots els trams.":
-    "Diseña el riego por goteo de una parcela y comprueba si el caudal llega a todos los tramos.",
-  "Pagesos, horts, instal·ladors de reg":
-    "Agricultores, huertos, instaladores de riego",
-  "Aplicacions multiplataforma i projectes d'electrònica amb plataformes com Arduino, micro:bit o Compluino.":
-    "Aplicaciones multiplataforma y proyectos de electrónica con plataformas como Arduino, micro:bit o Compluino.",
-  "Gestió del medi natural":
-    "Gestión del medio natural",
-  "Gestió forestal i del medi natural: inventaris, cartografia i SIG, i suport a la custòdia del territori.":
-    "Gestión forestal y del medio natural: inventarios, cartografía y SIG, y apoyo a la custodia del territorio.",
-  "Educació ambiental":
-    "Educación ambiental",
-  "Disseny de programes, activitats i materials, i assessorament a equipaments d'educació ambiental.":
-    "Diseño de programas, actividades y materiales, y asesoramiento a equipamientos de educación ambiental.",
   "Projectes d'electrònica":
     "Proyectos de electrónica",
   "Sensors, estacions de mesura, automatismes i robòtica educativa amb Arduino, micro:bit o Compluino, del prototip a la instal·lació.":
@@ -389,14 +359,10 @@ export const ES = {
   // Programari lliure en termes generals
   "Programari lliure, sempre que es pot":
     "Software libre, siempre que se puede",
-  "Som partidaris del programari lliure: fem servir eines lliures, hi contribuïm i, sempre que el projecte ho permet, publiquem el codi amb llicència lliure.":
-    "Somos partidarios del software libre: usamos herramientas libres, contribuimos a ellas y, siempre que el proyecto lo permite, publicamos el código con licencia libre.",
   "Quan el projecte ho permet, el codi es publica amb llicència lliure i qualsevol pot revisar què fa i com ho fa.":
     "Cuando el proyecto lo permite, el código se publica con licencia libre y cualquiera puede revisar qué hace y cómo lo hace.",
 
   // Apps pròpies: Android i web
-  "Aplicacions per entendre i cuidar el territori, a Google Play (Android) i al navegador (web).":
-    "Aplicaciones para entender y cuidar el territorio, en Google Play (Android) y en el navegador (web).",
 
   // Pàgines de cada app (terra-*.html), a partir de les fitxes de Google Play
   "Terra Bloc: models 3D del terreny per imprimir · L'Abelluco":
@@ -657,8 +623,6 @@ export const ES = {
   // Títols i encapçalaments per als cercadors
   "Apps per conèixer el terreny":
     "Apps para conocer el terreno",
-  "Apps, desenvolupament a mida i gestió forestal des d'Olba (Terol)":
-    "Apps, desarrollo a medida y gestión forestal desde Olba (Teruel)",
 
   // Preus del Pro a les pàgines de les apps (IVA inclòs)
   "Preu del Pro: 4,99 € (IVA inclòs), pagament únic.":
@@ -810,28 +774,28 @@ export const ES = {
   // Treballs: Siembra Teruel (CITA)
   "Siembra Teruel · CITA":
     "Siembra Teruel · CITA",
-  "Com se segueix una campanya de llavors?":
-    "¿Cómo se sigue una campaña de semillas?",
-  "Una web amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat perquè el CITA segueixi els padrins que les cultiven i les fitxes de laboratori.":
-    "Una web con el mapa y las fichas de 52 variedades locales de tomate, y un panel privado para que el CITA siga a los padrinos que las cultivan y las fichas de laboratorio.",
+  "Com es gestiona un programa d'apadrinament de llavors?":
+    "¿Cómo se gestiona un programa de apadrinamiento de semillas?",
+  "Un panell perquè el CITA gestioni el programa d'apadrinament del seu Banc de Llavors, centrat inicialment en les tomates, i una web pública amb les varietats apadrinades.":
+    "Un panel para que el CITA gestione el programa de apadrinamiento de su Banco de Semillas, centrado inicialmente en los tomates, y una web pública con las variedades apadrinadas.",
   "Desenvolupament web, dades, mapes":
     "Desarrollo web, datos, mapas",
-  "Siembra Teruel: panell web de les tomates del Banc de Llavors del CITA · L'Abelluco":
-    "Siembra Teruel: panel web de los tomates del Banco de Semillas del CITA · L'Abelluco",
-  "Web per al CITA, dins del projecte Siembra Teruel: una part pública amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat amb padrins, apadrinaments i fitxes de laboratori.":
-    "Web para el CITA, dentro del proyecto Siembra Teruel: una parte pública con el mapa y las fichas de 52 variedades locales de tomate, y un panel privado con padrinos, apadrinamientos y fichas de laboratorio.",
-  "Siembra Teruel: les tomates del Banc de Llavors del CITA":
-    "Siembra Teruel: los tomates del Banco de Semillas del CITA",
-  "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) en què persones de tota la província de Terol, els padrins, cultiven varietats tradicionals de tomata del seu Banc de Llavors.":
-    "Siembra Teruel es un proyecto del CITA (Centro de Investigación y Tecnología Agroalimentaria de Aragón) en el que personas de toda la provincia de Teruel, los padrinos, cultivan variedades tradicionales de tomate de su Banco de Semillas.",
-  "Per a la campanya del 2026 he fet un panell web privat on l'equip del CITA consulta en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments, amb les fotos, els comentaris i les fitxes de laboratori.":
-    "Para la campaña de 2026 he hecho un panel web privado donde el equipo del CITA consulta en un solo lugar las 56 variedades, los 180 padrinos y los 214 apadrinamientos, con las fotos, los comentarios y las fichas de laboratorio.",
-  "La web té també una part pública, oberta a tothom: el mapa de les varietats segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i mesures de laboratori.":
-    "La web tiene también una parte pública, abierta a todo el mundo: el mapa de las variedades según el municipio de origen y la ficha de 52 variedades locales de tomate, con fotos y medidas de laboratorio.",
+  "Siembra Teruel: un panell per a l'apadrinament de varietats locals · L'Abelluco":
+    "Siembra Teruel: un panel para el apadrinamiento de variedades locales · L'Abelluco",
+  "Panell web per gestionar el programa d'apadrinament del Banc de Llavors del CITA, centrat inicialment en les tomates, amb una web pública de les varietats apadrinades: mapa, fotos i dades de laboratori.":
+    "Panel web para gestionar el programa de apadrinamiento del Banco de Semillas del CITA, centrado inicialmente en los tomates, con una web pública de las variedades apadrinadas: mapa, fotos y datos de laboratorio.",
+  "Siembra Teruel: un panell per a l'apadrinament de varietats locals":
+    "Siembra Teruel: un panel para el apadrinamiento de variedades locales",
+  "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) per conservar les varietats tradicionals d'hortalisses i llegums de la província de Terol i fomentar-ne el cultiu. Els padrins, persones de tota la província, cultiven als seus horts varietats del Banc de Llavors.":
+    "Siembra Teruel es un proyecto del CITA (Centro de Investigación y Tecnología Agroalimentaria de Aragón) para conservar las variedades tradicionales de hortalizas y legumbres de la provincia de Teruel y fomentar su cultivo. Los padrinos, personas de toda la provincia, cultivan en sus huertas variedades del Banco de Semillas.",
+  "He creat el panell web amb què l'equip del CITA gestiona el programa d'apadrinament, centrat inicialment en les tomates. Hi consulta i hi edita en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments de la campanya del 2026, amb les fotos, els comentaris i les fitxes de laboratori.":
+    "He creado el panel web con el que el equipo del CITA gestiona el programa de apadrinamiento, centrado inicialmente en los tomates. En él consulta y edita en un solo lugar las 56 variedades, los 180 padrinos y los 214 apadrinamientos de la campaña de 2026, con las fotos, los comentarios y las fichas de laboratorio.",
+  "Inclou també una web pública, oberta a tothom, que mostra les varietats apadrinades: el mapa segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i dades de laboratori.":
+    "Incluye también una web pública, abierta a todo el mundo, que muestra las variedades apadrinadas: el mapa según el municipio de origen y la ficha de 52 variedades locales de tomate, con fotos y datos de laboratorio.",
   "Veure les varietats":
     "Ver las variedades",
-  "Web del CITA":
-    "Web del CITA",
+  "El projecte al web del CITA":
+    "El proyecto en la web del CITA",
   "Les varietats de la campanya, amb el mapa dels municipis d'origen":
     "Las variedades de la campaña, con el mapa de los municipios de origen",
   "Apadrinaments per comarca":
@@ -846,8 +810,8 @@ export const ES = {
     "Las variedades",
   "Llista amb cercador i mapa dels municipis d'origen":
     "Lista con buscador y mapa de los municipios de origen",
-  "Fitxa de cada varietat, amb el resum de les mesures de laboratori":
-    "Ficha de cada variedad, con el resumen de las medidas de laboratorio",
+  "Fitxa de cada varietat, amb el resum de les dades de laboratori":
+    "Ficha de cada variedad, con el resumen de los datos de laboratorio",
   "Comparació d'una mateixa varietat entre els llocs on es cultiva":
     "Comparación de una misma variedad entre los lugares donde se cultiva",
   "Padrins i apadrinaments":
@@ -1045,4 +1009,46 @@ export const ES = {
     "modelos locales y pequeños, especializados en una tarea, que funcionan en tu ordenador con pocos recursos y sin que los datos salgan de él",
   "fer-la servir bé: cuidar les dades, revisar sempre el que diu, no dependre d'una sola empresa i provar models oberts":
     "usarla bien: cuidar los datos, revisar siempre lo que dice, no depender de una sola empresa y probar modelos abiertos",
+
+  // Portada amb l'oferta i un treball, enllaços de Serveis als treballs i Custòdia
+  "Mapes, dades i formació per al món rural · Olba (Terol)":
+    "Mapas, datos y formación para el mundo rural · Olba (Teruel)",
+  "Ajudo entitats, cooperatives i centres de recerca a recollir, ordenar i compartir les dades del territori, amb mapes i aplicacions a mida. També formo professorat.":
+    "Ayudo a entidades, cooperativas y centros de investigación a recoger, ordenar y compartir los datos del territorio, con mapas y aplicaciones a medida. También formo a profesorado.",
+  "Veure treballs":
+    "Ver trabajos",
+  "Treball destacat":
+    "Trabajo destacado",
+  "Veure el projecte":
+    "Ver el proyecto",
+  "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les dades de laboratori.":
+    "El Banco de Semillas del CITA conserva variedades tradicionales de hortalizas y legumbres de Teruel, y personas de toda la provincia las apadrinan y las cultivan. He creado el panel con el que el CITA gestiona este programa, centrado inicialmente en los tomates, y una web pública que muestra las variedades apadrinadas y los datos de laboratorio.",
+  "Dades per a projectes agroambientals":
+    "Datos para proyectos agroambientales",
+  "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":
+    "Recogida de datos, paneles privados, mapas y catálogos públicos para centros de investigación, bancos de semillas, cooperativas y entidades.",
+  "Un exemple: Siembra Teruel":
+    "Un ejemplo: Siembra Teruel",
+  "Educació i formació":
+    "Educación y formación",
+  "Formació per al professorat i materials d'educació ambiental: hort escolar, mapes i micro:bit.":
+    "Formación para el profesorado y materiales de educación ambiental: huerto escolar, mapas y micro:bit.",
+  "Rutes i territori":
+    "Rutas y territorio",
+  "Les rutes d'un municipi o d'un establiment en una pàgina pròpia, amb mapa, perfil i un cartell amb codi QR.":
+    "Las rutas de un municipio o de un establecimiento en una página propia, con mapa, perfil y un cartel con código QR.",
+  "Una demostració: la zona d'Olba":
+    "Una demostración: la zona de Olba",
+  "També faig electrònica a mida, assessorament en noves tecnologies i gestió forestal i del medi natural.":
+    "También hago electrónica a medida, asesoramiento en nuevas tecnologías y gestión forestal y del medio natural.",
+  "Tots els serveis":
+    "Todos los servicios",
+  "Un exemple: les apps Terra":
+    "Un ejemplo: las apps Terra",
+  "Un exemple: El otro lado":
+    "Un ejemplo: El otro lado",
+  "Custòdia està oberta a col·laboracions: si formes part d'una entitat de custòdia i t'interessa, parlem-ne.":
+    "Custòdia está abierta a colaboraciones: si formas parte de una entidad de custodia y te interesa, hablemos.",
+  "Soc partidari del programari lliure: faig servir eines lliures, hi contribueixo i, sempre que el projecte ho permet, publico el codi amb llicència lliure.":
+    "Soy partidario del software libre: uso herramientas libres, contribuyo a ellas y, siempre que el proyecto lo permite, publico el código con licencia libre.",
 };

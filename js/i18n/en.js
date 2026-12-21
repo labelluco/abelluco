@@ -35,10 +35,6 @@ export const EN = {
     'The viewshed of a point over the terrain, with the height of the observer and the target.',
   'Antenes, internet rural, incendis, impacte visual': 'Antennas, rural internet, wildfires, visual impact',
 
-  'Quantes hores de sol hi toquen?': 'How many hours of sun does it get?',
-  "Hores de sol directe d'un punt o d'una parcel·la, amb l'ombra de les muntanyes, qualsevol dia de l'any.":
-    'Hours of direct sun on a point or a parcel, with the shadow of the mountains, on any day of the year.',
-  'Cultius, hivernacles, plaques solars, cases': 'Crops, greenhouses, solar panels, homes',
 
   'Com és aquesta ruta?': 'What is this route like?',
   "Grava les teves sortides i segueix tracks sobre el mapa. Obre GPX o KML, mira'n el perfil i el relleu 3D, uneix-los i edita'ls.":
@@ -79,16 +75,10 @@ export const EN = {
     "Technology and the natural environment in service of the land",
   "Què puc fer per tu":
     "What I can do for you",
-  "Descobreix les apps":
-    "Discover the apps",
   "Què faig":
     "What I do",
-  "Apps pròpies":
-    "My own apps",
   "Les apps":
     "The apps",
-  "Desenvolupament a mida":
-    "Custom development",
   "Han confiat en L'Abelluco":
     "They have trusted L'Abelluco",
   "Parlem del teu projecte":
@@ -213,8 +203,6 @@ export const EN = {
   // Portada nova: carrusel de les apps i clients
   "Tecnologia i ruralitat.":
     "Technology and rural life.",
-  "A L'Abelluco treballem amb eines digitals, educació ambiental i gestió del medi natural per entendre i cuidar el territori. Ho fem des del món rural i amb els valors de l'economia social i solidària.":
-    "At L'Abelluco we work with digital tools, environmental education and natural environment management to understand and care for the land. We do it from the countryside, with the values of the social and solidarity economy.",
   "Més informació":
     "Learn more",
   "App anterior":
@@ -345,30 +333,12 @@ export const EN = {
     "Landowners, farmers, estate managers",
   "En desenvolupament":
     "In development",
-  "Aquestes apps encara les estic acabant. Arribaran a Google Play quan estiguin a punt.":
-    "I'm still finishing these apps. They will reach Google Play when they're ready.",
   "Coincideix la meva parcel·la amb el Cadastre?":
     "Does my parcel match the Cadastre?",
   "Mesura una parcel·la sobre el terreny amb el GPS del mòbil i compara-la amb la del Cadastre.":
     "Measure a parcel on the ground with your phone's GPS and compare it with the Cadastre's.",
   "Propietaris, pagesos, tècnics de camp":
     "Landowners, farmers, field technicians",
-  "Arriba l'aigua a tot arreu?":
-    "Does the water reach everywhere?",
-  "Dissenya el reg per goteig d'una parcel·la i comprova si el cabal arriba a tots els trams.":
-    "Design drip irrigation for a parcel and check whether the flow reaches every section.",
-  "Pagesos, horts, instal·ladors de reg":
-    "Farmers, gardens, irrigation installers",
-  "Aplicacions multiplataforma i projectes d'electrònica amb plataformes com Arduino, micro:bit o Compluino.":
-    "Cross-platform apps and electronics projects with platforms such as Arduino, micro:bit or Compluino.",
-  "Gestió del medi natural":
-    "Natural environment management",
-  "Gestió forestal i del medi natural: inventaris, cartografia i SIG, i suport a la custòdia del territori.":
-    "Forest and natural environment management: inventories, mapping and GIS, and support for land stewardship.",
-  "Educació ambiental":
-    "Environmental education",
-  "Disseny de programes, activitats i materials, i assessorament a equipaments d'educació ambiental.":
-    "Design of programmes, activities and materials, and advice for environmental education centres.",
   "Projectes d'electrònica":
     "Electronics projects",
   "Sensors, estacions de mesura, automatismes i robòtica educativa amb Arduino, micro:bit o Compluino, del prototip a la instal·lació.":
@@ -389,14 +359,10 @@ export const EN = {
   // Programari lliure en termes generals
   "Programari lliure, sempre que es pot":
     "Free software, whenever possible",
-  "Som partidaris del programari lliure: fem servir eines lliures, hi contribuïm i, sempre que el projecte ho permet, publiquem el codi amb llicència lliure.":
-    "We support free software: we use free tools, contribute to them and, whenever the project allows it, publish the code under a free licence.",
   "Quan el projecte ho permet, el codi es publica amb llicència lliure i qualsevol pot revisar què fa i com ho fa.":
     "When the project allows it, the code is published under a free licence and anyone can review what it does and how.",
 
   // Apps pròpies: Android i web
-  "Aplicacions per entendre i cuidar el territori, a Google Play (Android) i al navegador (web).":
-    "Apps to understand and care for the land, on Google Play (Android) and in your browser (web).",
 
   // Pàgines de cada app (terra-*.html), a partir de les fitxes de Google Play
   "Terra Bloc: models 3D del terreny per imprimir · L'Abelluco":
@@ -657,8 +623,6 @@ export const EN = {
   // Títols i encapçalaments per als cercadors
   "Apps per conèixer el terreny":
     "Apps to get to know the land",
-  "Apps, desenvolupament a mida i gestió forestal des d'Olba (Terol)":
-    "Apps, custom development and forestry from Olba (Teruel, Spain)",
 
   // Preus del Pro a les pàgines de les apps (IVA inclòs)
   "Preu del Pro: 4,99 € (IVA inclòs), pagament únic.":
@@ -810,28 +774,28 @@ export const EN = {
   // Treballs: Siembra Teruel (CITA)
   "Siembra Teruel · CITA":
     "Siembra Teruel · CITA",
-  "Com se segueix una campanya de llavors?":
-    "How do you keep track of a seed campaign?",
-  "Una web amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat perquè el CITA segueixi els padrins que les cultiven i les fitxes de laboratori.":
-    "A website with the map and pages of 52 local tomato varieties, and a private dashboard for CITA to follow the growers who sponsor them and the lab records.",
+  "Com es gestiona un programa d'apadrinament de llavors?":
+    "How do you manage a seed sponsorship programme?",
+  "Un panell perquè el CITA gestioni el programa d'apadrinament del seu Banc de Llavors, centrat inicialment en les tomates, i una web pública amb les varietats apadrinades.":
+    "A dashboard for CITA to manage its Seed Bank's sponsorship programme, focused initially on tomatoes, and a public website of the sponsored varieties.",
   "Desenvolupament web, dades, mapes":
     "Web development, data, maps",
-  "Siembra Teruel: panell web de les tomates del Banc de Llavors del CITA · L'Abelluco":
-    "Siembra Teruel: web dashboard for the tomatoes in CITA's Seed Bank · L'Abelluco",
-  "Web per al CITA, dins del projecte Siembra Teruel: una part pública amb el mapa i les fitxes de 52 varietats locals de tomata, i un panell privat amb padrins, apadrinaments i fitxes de laboratori.":
-    "A website for CITA, as part of the Siembra Teruel project: a public section with the map and pages of 52 local tomato varieties, and a private dashboard with sponsors, sponsorships and lab records.",
-  "Siembra Teruel: les tomates del Banc de Llavors del CITA":
-    "Siembra Teruel: the tomatoes in CITA's Seed Bank",
-  "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) en què persones de tota la província de Terol, els padrins, cultiven varietats tradicionals de tomata del seu Banc de Llavors.":
-    "Siembra Teruel is a project by CITA (the Agrifood Research and Technology Centre of Aragon) in which people from all over the province of Teruel, the sponsors, grow traditional tomato varieties from its Seed Bank.",
-  "Per a la campanya del 2026 he fet un panell web privat on l'equip del CITA consulta en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments, amb les fotos, els comentaris i les fitxes de laboratori.":
-    "For the 2026 campaign I built a private web dashboard where the CITA team can see the 56 varieties, 180 sponsors and 214 sponsorships in one place, with their photos, comments and lab records.",
-  "La web té també una part pública, oberta a tothom: el mapa de les varietats segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i mesures de laboratori.":
-    "The website also has a public section, open to everyone: a map of the varieties by municipality of origin and a page for each of 52 local tomato varieties, with photos and lab measurements (in Spanish).",
+  "Siembra Teruel: un panell per a l'apadrinament de varietats locals · L'Abelluco":
+    "Siembra Teruel: a dashboard for sponsoring local varieties · L'Abelluco",
+  "Panell web per gestionar el programa d'apadrinament del Banc de Llavors del CITA, centrat inicialment en les tomates, amb una web pública de les varietats apadrinades: mapa, fotos i dades de laboratori.":
+    "A web dashboard to manage the sponsorship programme of CITA's Seed Bank, focused initially on tomatoes, with a public website of the sponsored varieties: map, photos and lab data.",
+  "Siembra Teruel: un panell per a l'apadrinament de varietats locals":
+    "Siembra Teruel: a dashboard for sponsoring local varieties",
+  "Siembra Teruel és un projecte del CITA (Centre d'Investigació i Tecnologia Agroalimentària d'Aragó) per conservar les varietats tradicionals d'hortalisses i llegums de la província de Terol i fomentar-ne el cultiu. Els padrins, persones de tota la província, cultiven als seus horts varietats del Banc de Llavors.":
+    "Siembra Teruel is a project by CITA (the Agri-Food Research and Technology Centre of Aragon) to preserve the traditional vegetable and legume varieties of the province of Teruel and encourage people to grow them. The sponsors, people from across the province, grow varieties from the Seed Bank in their own gardens.",
+  "He creat el panell web amb què l'equip del CITA gestiona el programa d'apadrinament, centrat inicialment en les tomates. Hi consulta i hi edita en un sol lloc les 56 varietats, els 180 padrins i els 214 apadrinaments de la campanya del 2026, amb les fotos, els comentaris i les fitxes de laboratori.":
+    "I built the web dashboard the CITA team uses to manage the sponsorship programme, focused initially on tomatoes. In one place, they can view and edit the 56 varieties, 180 sponsors and 214 sponsorships of the 2026 season, with photos, comments and lab records.",
+  "Inclou també una web pública, oberta a tothom, que mostra les varietats apadrinades: el mapa segons el municipi d'origen i la fitxa de 52 varietats locals de tomata, amb fotos i dades de laboratori.":
+    "It also includes a public website, open to everyone, showing the sponsored varieties: a map by municipality of origin and pages for 52 local tomato varieties, with photos and lab data.",
   "Veure les varietats":
     "See the varieties",
-  "Web del CITA":
-    "CITA website",
+  "El projecte al web del CITA":
+    "The project on CITA's website",
   "Les varietats de la campanya, amb el mapa dels municipis d'origen":
     "The campaign's varieties, with a map of where they come from",
   "Apadrinaments per comarca":
@@ -846,8 +810,8 @@ export const EN = {
     "The varieties",
   "Llista amb cercador i mapa dels municipis d'origen":
     "A searchable list and a map of where each one comes from",
-  "Fitxa de cada varietat, amb el resum de les mesures de laboratori":
-    "A page for each variety, with a summary of the lab measurements",
+  "Fitxa de cada varietat, amb el resum de les dades de laboratori":
+    "A page for each variety, with a summary of the lab data",
   "Comparació d'una mateixa varietat entre els llocs on es cultiva":
     "The same variety compared across the places where it is grown",
   "Padrins i apadrinaments":
@@ -1045,4 +1009,46 @@ export const EN = {
     "small local models, specialised in one task, that run on your own computer with few resources and without your data leaving it",
   "fer-la servir bé: cuidar les dades, revisar sempre el que diu, no dependre d'una sola empresa i provar models oberts":
     "using it well: looking after your data, always checking what it says, not depending on a single company and trying open models",
+
+  // Portada amb l'oferta i un treball, enllaços de Serveis als treballs i Custòdia
+  "Mapes, dades i formació per al món rural · Olba (Terol)":
+    "Maps, data and training for rural areas · Olba (Teruel, Spain)",
+  "Ajudo entitats, cooperatives i centres de recerca a recollir, ordenar i compartir les dades del territori, amb mapes i aplicacions a mida. També formo professorat.":
+    "I help organisations, cooperatives and research centres collect, organise and share data about their land, with custom maps and apps. I also train teachers.",
+  "Veure treballs":
+    "See my work",
+  "Treball destacat":
+    "Featured project",
+  "Veure el projecte":
+    "See the project",
+  "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les dades de laboratori.":
+    "CITA's Seed Bank preserves traditional vegetable and legume varieties from Teruel, and people across the province sponsor and grow them. I built the dashboard CITA uses to manage this programme, focused initially on tomatoes, and a public website showing the sponsored varieties and the lab data.",
+  "Dades per a projectes agroambientals":
+    "Data for agri-environmental projects",
+  "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":
+    "Data collection, private dashboards, and public maps and catalogues for research centres, seed banks, cooperatives and organisations.",
+  "Un exemple: Siembra Teruel":
+    "An example: Siembra Teruel",
+  "Educació i formació":
+    "Education and training",
+  "Formació per al professorat i materials d'educació ambiental: hort escolar, mapes i micro:bit.":
+    "Teacher training and environmental education materials: school gardens, maps and micro:bit.",
+  "Rutes i territori":
+    "Routes and places",
+  "Les rutes d'un municipi o d'un establiment en una pàgina pròpia, amb mapa, perfil i un cartell amb codi QR.":
+    "The routes around a village or a business on their own page, with a map, elevation profile and a poster with a QR code.",
+  "Una demostració: la zona d'Olba":
+    "A demo: the Olba area",
+  "També faig electrònica a mida, assessorament en noves tecnologies i gestió forestal i del medi natural.":
+    "I also do custom electronics, technology advice, and forest and natural environment management.",
+  "Tots els serveis":
+    "All services",
+  "Un exemple: les apps Terra":
+    "An example: the Terra apps",
+  "Un exemple: El otro lado":
+    "An example: El otro lado",
+  "Custòdia està oberta a col·laboracions: si formes part d'una entitat de custòdia i t'interessa, parlem-ne.":
+    "Custòdia is open to collaboration: if you are part of a land stewardship organisation and are interested, let's talk.",
+  "Soc partidari del programari lliure: faig servir eines lliures, hi contribueixo i, sempre que el projecte ho permet, publico el codi amb llicència lliure.":
+    "I support free software: I use free tools, contribute to them and, whenever the project allows it, publish the code under a free licence.",
 };
