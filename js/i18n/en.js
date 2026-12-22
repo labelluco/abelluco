@@ -287,8 +287,8 @@ export const EN = {
   // Qui soc i contacte
   "Contacte · L'Abelluco":
     "Contact · L'Abelluco",
-  "Contacta amb L'Abelluco per parlar del teu projecte: apps, Arduino, gestió forestal, educació ambiental o noves tecnologies.":
-    "Get in touch with L'Abelluco to talk about your project: apps, Arduino, forest management, environmental education or new technologies.",
+  "Contacta amb L'Abelluco per parlar del teu projecte: apps, Arduino, gestió forestal, educació ambiental o eines digitals.":
+    "Get in touch with L'Abelluco to talk about your project: apps, Arduino, forest management, environmental education or digital tools.",
   "Explica'm què necessites.":
     "Tell me what you need.",
   "Escriu-me":
