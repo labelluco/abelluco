@@ -91,10 +91,10 @@ export const EN = {
     "Terrain apps: 3D models, slopes, routes and cadastral plots · L'Abelluco",
   "Serveis: apps a mida, Arduino i gestió forestal · L'Abelluco":
     "Services: custom apps, Arduino and forestry · L'Abelluco",
-  "Desenvolupament d'apps per a Google Play i a mida, multiplataforma, Arduino, gestió forestal i assessorament en educació ambiental i noves tecnologies.":
-    "Google Play and custom app development, cross-platform, Arduino, forest management and advice on environmental education and new technologies.",
-  "Eines digitals, educació ambiental i gestió del medi natural per a entitats, cooperatives, centres de recerca, administracions i persones que viuen i treballen al medi rural.":
-    "Digital tools, environmental education and natural environment management for associations, cooperatives, research centres, public bodies and people who live and work in rural areas.",
+  "Desenvolupament d'apps per a Google Play i a mida, multiplataforma, Arduino, gestió forestal i assessorament en educació ambiental i eines digitals.":
+    "Google Play and custom app development, cross-platform, Arduino, forest management and advice on environmental education and digital tools.",
+  "Eines digitals, educació ambiental i gestió del medi natural per a ajuntaments i entitats vinculades al món rural.":
+    "Digital tools, environmental education and natural environment management for local councils and organisations linked to rural areas.",
   "Tecnologia":
     "Technology",
   "Apps per a Google Play":
@@ -125,8 +125,8 @@ export const EN = {
     "Environmental education advice",
   "Disseny de programes, activitats i materials.":
     "Design of programmes, activities and materials.",
-  "Assessorament en noves tecnologies":
-    "New technologies advice",
+  "Formació i assessorament en eines digitals":
+    "Training and advice on digital tools",
   "Ajuda per triar, implantar i aprendre a fer servir eines digitals, amb preferència pel programari lliure.":
     "Help choosing, setting up and learning to use digital tools, with a preference for free software.",
   "Com treballo: els valors de l'economia social i solidària":
@@ -1011,10 +1011,10 @@ export const EN = {
     "using it well: looking after your data, always checking what it says, not depending on a single company and trying open models",
 
   // Portada amb l'oferta i un treball, enllaços de Serveis als treballs i Custòdia
-  "Mapes, dades i formació per al món rural · Olba (Terol)":
-    "Maps, data and training for rural areas · Olba (Teruel, Spain)",
-  "Ajudo entitats, cooperatives i centres de recerca a recollir, ordenar i compartir les dades del territori, amb mapes i aplicacions a mida. També formo professorat.":
-    "I help organisations, cooperatives and research centres collect, organise and share data about their land, with custom maps and apps. I also train teachers.",
+  "Mapes, dades geoespacials i formació · Olba (Terol)":
+    "Maps, geospatial data and training · Olba (Teruel, Spain)",
+  "Ajudo ajuntaments i entitats vinculades al món rural a tenir les dades del territori ordenades, a mà i fàcils de compartir, amb mapes i aplicacions a mida. També ofereixo formació i assessorament per utilitzar les eines digitals i la intel·ligència artificial amb criteri.":
+    "I help local councils and organisations linked to rural areas keep data about their land organised, at hand and easy to share, with custom maps and apps. I also offer training and advice on using digital tools and artificial intelligence with judgement.",
   "Veure treballs":
     "See my work",
   "Treball destacat":
@@ -1025,22 +1025,22 @@ export const EN = {
     "CITA's Seed Bank preserves traditional vegetable and legume varieties from Teruel, and people across the province sponsor and grow them. I built the dashboard CITA uses to manage this programme, focused initially on tomatoes, and a public website showing the sponsored varieties and the lab data.",
   "Dades per a projectes agroambientals":
     "Data for agri-environmental projects",
-  "Recollida de dades, panells privats, mapes i catàlegs públics per a centres de recerca, bancs de llavors, cooperatives i entitats.":
-    "Data collection, private dashboards, and public maps and catalogues for research centres, seed banks, cooperatives and organisations.",
+  "Recollida de dades, panells privats, mapes i catàlegs públics per a entitats vinculades al món rural.":
+    "Data collection, private dashboards, and public maps and catalogues for organisations linked to rural areas.",
   "Un exemple: Siembra Teruel":
     "An example: Siembra Teruel",
   "Educació i formació":
     "Education and training",
-  "Formació per al professorat i materials d'educació ambiental: hort escolar, mapes i micro:bit.":
-    "Teacher training and environmental education materials: school gardens, maps and micro:bit.",
+  "Formació per al professorat (hort escolar, mapes, micro:bit i intel·ligència artificial amb criteri) i materials d'educació ambiental.":
+    "Teacher training (school gardens, maps, micro:bit and artificial intelligence with judgement) and environmental education materials.",
   "Rutes i territori":
     "Routes and places",
   "Les rutes d'un municipi o d'un establiment en una pàgina pròpia, amb mapa, perfil i un cartell amb codi QR.":
     "The routes around a village or a business on their own page, with a map, elevation profile and a poster with a QR code.",
   "Una demostració: la zona d'Olba":
     "A demo: the Olba area",
-  "També faig electrònica a mida, assessorament en noves tecnologies i gestió forestal i del medi natural.":
-    "I also do custom electronics, technology advice, and forest and natural environment management.",
+  "També faig electrònica a mida, formació i assessorament en eines digitals i gestió forestal i del medi natural.":
+    "I also do custom electronics, training and advice on digital tools, and forest and natural environment management.",
   "Un exemple: les apps Terra":
     "An example: the Terra apps",
   "Un exemple: El otro lado":
