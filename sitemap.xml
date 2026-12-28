@@ -2,19 +2,19 @@
 <!-- Generat per eines/generar-idiomes.mjs: no l'editis a mà.
      Cada pàgina traduïda hi és tres vegades (català a l'arrel, es/ i en/), enllaçades amb hreflang. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://labelluco.net/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://labelluco.net/</loc><lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/"/>
   </url>
-  <url><loc>https://labelluco.net/es/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://labelluco.net/es/</loc><lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/"/>
   </url>
-  <url><loc>https://labelluco.net/en/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://labelluco.net/en/</loc><lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/"/>
@@ -56,19 +56,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/serveis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/serveis.html"/>
   </url>
-  <url><loc>https://labelluco.net/qui-soc.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://labelluco.net/qui-soc.html</loc><lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/qui-soc.html"/>
   </url>
-  <url><loc>https://labelluco.net/es/qui-soc.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://labelluco.net/es/qui-soc.html</loc><lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/qui-soc.html"/>
   </url>
-  <url><loc>https://labelluco.net/en/qui-soc.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://labelluco.net/en/qui-soc.html</loc><lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://labelluco.net/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://labelluco.net/es/qui-soc.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/qui-soc.html"/>
@@ -272,11 +272,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://labelluco.net/en/el-otro-lado.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://labelluco.net/el-otro-lado.html"/>
   </url>
-  <url><loc>https://labelluco.net/privacitat/terraanalisi.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://labelluco.net/privacitat/terrabloc.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://labelluco.net/privacitat/terracamp.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://labelluco.net/privacitat/terraparceles.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://labelluco.net/privacitat/terrarutes.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terraanalisi.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terrabloc.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terracamp.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terraparceles.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://labelluco.net/privacitat/terrarutes.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://labelluco.net/privacitat/terravisibilitat.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://labelluco.net/privacitat/web.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://labelluco.net/condicions/terraanalisi.html</loc><lastmod>2026-12-22</lastmod></url>
