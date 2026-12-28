@@ -349,6 +349,8 @@ export const ES = {
     "Apps para ver, medir y entender el relieve de cualquier lugar del mundo: modelos 3D para imprimir, pendientes, visibilidad, horas de sol y rutas.",
   "Eines digitals per entendre i cuidar el territori: mapes, apps, dades, formació i assessorament en l'ús ètic i coherent de la IA.":
     "Herramientas digitales para entender y cuidar el territorio: mapas, apps, datos, formación y asesoramiento en el uso ético y coherente de la IA.",
+  "Quan un poble perd gent, també perd qui en cuida els horts, els boscos i els camins, i qui en pot ensenyar els noms i els usos. Ja no basta parlar de sostenibilitat: cal regenerar el territori i la vida de la gent que hi viu.":
+    "Cuando un pueblo pierde gente, también pierde a quienes cuidan sus huertos, sus bosques y sus caminos, y a quienes pueden enseñar sus nombres y sus usos. Ya no basta con hablar de sostenibilidad: hay que regenerar el territorio y la vida de la gente que vive en él.",
   "Crec que el territori necessita gent que el conegui i el cuidi, i que cal mirar-lo com un tot: el bosc, l'aigua, els conreus, el paisatge i les persones que hi viuen.":
     "Creo que el territorio necesita gente que lo conozca y lo cuide, y que hay que mirarlo como un todo: el bosque, el agua, los cultivos, el paisaje y las personas que viven en él.",
 
@@ -1011,10 +1013,10 @@ export const ES = {
     "usarla bien: cuidar los datos, revisar siempre lo que dice, no depender de una sola empresa y probar modelos abiertos",
 
   // Portada amb l'oferta i un treball, enllaços de Serveis als treballs i Custòdia
-  "Mapes, dades geoespacials i formació · Olba (Terol)":
-    "Mapas, datos geoespaciales y formación · Olba (Teruel)",
-  "Ajudo ajuntaments i entitats vinculades al món rural a tenir les dades del territori ordenades, a mà i fàcils de compartir, amb mapes i aplicacions a mida. També ofereixo formació i assessorament per utilitzar les eines digitals i la intel·ligència artificial amb criteri.":
-    "Ayudo a ayuntamientos y entidades vinculadas al mundo rural a tener los datos del territorio ordenados, a mano y fáciles de compartir, con mapas y aplicaciones a medida. También ofrezco formación y asesoramiento para utilizar las herramientas digitales y la inteligencia artificial con criterio.",
+  "Eines digitals, mapes i formació · Olba (Terol)":
+    "Herramientas digitales, mapas y formación · Olba (Teruel)",
+  "Ajudo ajuntaments i entitats vinculades al món rural a conèixer, gestionar i cuidar el territori, amb mapes i aplicacions a mida que faciliten la feina de cada dia. També ofereixo educació ambiental, formació i assessorament per utilitzar les eines digitals i la intel·ligència artificial amb criteri.":
+    "Ayudo a ayuntamientos y entidades vinculadas al mundo rural a conocer, gestionar y cuidar el territorio, con mapas y aplicaciones a medida que facilitan el trabajo de cada día. También ofrezco educación ambiental, formación y asesoramiento para utilizar las herramientas digitales y la inteligencia artificial con criterio.",
   "Veure treballs":
     "Ver trabajos",
   "Treball destacat":
@@ -1023,10 +1025,10 @@ export const ES = {
     "Ver el proyecto",
   "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les dades de laboratori.":
     "El Banco de Semillas del CITA conserva variedades tradicionales de hortalizas y legumbres de Teruel, y personas de toda la provincia las apadrinan y las cultivan. He creado el panel con el que el CITA gestiona este programa, centrado inicialmente en los tomates, y una web pública que muestra las variedades apadrinadas y los datos de laboratorio.",
-  "Dades per a projectes agroambientals":
-    "Datos para proyectos agroambientales",
-  "Recollida de dades, panells privats, mapes i catàlegs públics per a entitats vinculades al món rural.":
-    "Recogida de datos, paneles privados, mapas y catálogos públicos para entidades vinculadas al mundo rural.",
+  "Eines per a projectes agroambientals":
+    "Herramientas para proyectos agroambientales",
+  "Aplicacions a mida per recollir dades, gestionar el projecte i compartir-ne els resultats amb mapes i catàlegs públics.":
+    "Aplicaciones a medida para recoger datos, gestionar el proyecto y compartir sus resultados con mapas y catálogos públicos.",
   "Un exemple: Siembra Teruel":
     "Un ejemplo: Siembra Teruel",
   "Educació i formació":

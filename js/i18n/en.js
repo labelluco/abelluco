@@ -349,6 +349,8 @@ export const EN = {
     "Apps to see, measure and understand the terrain anywhere in the world: printable 3D models, slopes, visibility, sun hours and routes.",
   "Eines digitals per entendre i cuidar el territori: mapes, apps, dades, formació i assessorament en l'ús ètic i coherent de la IA.":
     "Digital tools to understand and care for the land: maps, apps, data, training, and advice on the ethical and consistent use of AI.",
+  "Quan un poble perd gent, també perd qui en cuida els horts, els boscos i els camins, i qui en pot ensenyar els noms i els usos. Ja no basta parlar de sostenibilitat: cal regenerar el territori i la vida de la gent que hi viu.":
+    "When a village loses people, it also loses those who care for its vegetable gardens, woods and paths, and those who can teach their names and uses. Talking about sustainability is no longer enough: we need to regenerate the land and the lives of the people who live there.",
   "Crec que el territori necessita gent que el conegui i el cuidi, i que cal mirar-lo com un tot: el bosc, l'aigua, els conreus, el paisatge i les persones que hi viuen.":
     "I believe the land needs people who know it and care for it, and that it has to be seen as a whole: forests, water, crops, landscape and the people who live there.",
 
@@ -1011,10 +1013,10 @@ export const EN = {
     "using it well: looking after your data, always checking what it says, not depending on a single company and trying open models",
 
   // Portada amb l'oferta i un treball, enllaços de Serveis als treballs i Custòdia
-  "Mapes, dades geoespacials i formació · Olba (Terol)":
-    "Maps, geospatial data and training · Olba (Teruel, Spain)",
-  "Ajudo ajuntaments i entitats vinculades al món rural a tenir les dades del territori ordenades, a mà i fàcils de compartir, amb mapes i aplicacions a mida. També ofereixo formació i assessorament per utilitzar les eines digitals i la intel·ligència artificial amb criteri.":
-    "I help local councils and organisations linked to rural areas keep data about their land organised, at hand and easy to share, with custom maps and apps. I also offer training and advice on using digital tools and artificial intelligence with judgement.",
+  "Eines digitals, mapes i formació · Olba (Terol)":
+    "Digital tools, maps and training · Olba (Teruel, Spain)",
+  "Ajudo ajuntaments i entitats vinculades al món rural a conèixer, gestionar i cuidar el territori, amb mapes i aplicacions a mida que faciliten la feina de cada dia. També ofereixo educació ambiental, formació i assessorament per utilitzar les eines digitals i la intel·ligència artificial amb criteri.":
+    "I help local councils and organisations linked to rural areas get to know, manage and care for their land, with custom maps and apps that make everyday work easier. I also offer environmental education, training and advice on using digital tools and artificial intelligence with judgement.",
   "Veure treballs":
     "See my work",
   "Treball destacat":
@@ -1023,10 +1025,10 @@ export const EN = {
     "See the project",
   "El Banc de Llavors del CITA conserva varietats tradicionals d'hortalisses i llegums de Terol, i persones de tota la província les apadrinen i les cultiven. He creat el panell amb què el CITA gestiona aquest programa, centrat inicialment en les tomates, i una web pública que mostra les varietats apadrinades i les dades de laboratori.":
     "CITA's Seed Bank preserves traditional vegetable and legume varieties from Teruel, and people across the province sponsor and grow them. I built the dashboard CITA uses to manage this programme, focused initially on tomatoes, and a public website showing the sponsored varieties and the lab data.",
-  "Dades per a projectes agroambientals":
-    "Data for agri-environmental projects",
-  "Recollida de dades, panells privats, mapes i catàlegs públics per a entitats vinculades al món rural.":
-    "Data collection, private dashboards, and public maps and catalogues for organisations linked to rural areas.",
+  "Eines per a projectes agroambientals":
+    "Tools for agri-environmental projects",
+  "Aplicacions a mida per recollir dades, gestionar el projecte i compartir-ne els resultats amb mapes i catàlegs públics.":
+    "Custom apps to collect data, manage the project and share its results through public maps and catalogues.",
   "Un exemple: Siembra Teruel":
     "An example: Siembra Teruel",
   "Educació i formació":
