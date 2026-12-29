@@ -2,6 +2,7 @@
 
 Una línia per decisió, la més recent a dalt: data — decisió — perquè.
 
+- 2026-12-29 — Privadesa de les sis apps amb Pro: a Polar, a més de la clau, s'hi envien el nom de l'app i els identificadors de l'activació i de L'Abelluco — deia que només s'hi enviava la clau
 - 2026-12-28 — Portada: «Eines digitals, mapes i formació» i l'entrada parla de conèixer, gestionar i cuidar el territori (abans, de tenir-ne les dades ordenades); la primera targeta passa de «Dades» a «Eines per a projectes agroambientals»; «Qui soc» explica per què cal regenerar el territori — decisió de Mario: les dades són un mitjà, no l'objectiu; mateix enfocament que la candidatura a SpinUOC Rural. Excepció a la web tancada fins al març; el titular, Serveis i els preus no canvien
 - 2026-12-22 — Correu de contacte hola@labelluco.net (bústia a Hostinger) a totes les pàgines, també a privadesa i condicions (amb data nova), en lloc del Gmail — més professional davant de clients; el Gmail continua sent el compte de Google Play, Firebase i Search Console
 - 2026-12-22 — Textos de portada i Serveis: «Mapes, dades geoespacials i formació»; el públic són «ajuntaments i entitats vinculades al món rural» (sense enumerar cooperatives ni centres de recerca) i s'hi ofereix formació i assessorament en eines digitals i IA amb criteri; el botó «Què puc fer per tu» continua anant a Serveis — decisió de Mario, contrastada amb Claude i ChatGPT; el text diu què hi guanya el client. Web tancada tres mesos, excepte errors i treballs nous
