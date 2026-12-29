@@ -413,8 +413,6 @@ export const EN = {
     "It also works in your phone or computer browser, with nothing to install.",
   "Baixa a Google Play":
     "Get it on Google Play",
-  "Funciona al navegador del mòbil o de l'ordinador, sense instal·lar res. Aviat, també a Google Play.":
-    "Works in your phone or computer browser, with nothing to install. Coming soon to Google Play.",
   "Què pots fer":
     "What you can do",
   "Gratuïta, amb un Pro de pagament únic":
